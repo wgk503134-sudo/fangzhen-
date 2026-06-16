@@ -1,0 +1,85 @@
+启动
+cd D:\bidding-demo-work\01-platform-source
+powershell -NoProfile -ExecutionPolicy Bypass -File .\start-demo.ps1
+1. 检查 / 安装 backend 依赖
+2. 检查 / 安装 frontend 依赖
+3. 启动后端：http://localhost:3070
+4. 启动前端：http://localhost:5173  访问这个地址
+5. 自动打开浏览器首页
+
+
+cd D:\bidding-demo-work\01-platform-source
+
+# 1. 启动整个平台
+.\start-demo.ps1
+
+# 2. 启动组网设备模拟服务
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\network\start-device-sim.ps1
+
+# 3. 检查组网演示环境
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\network\check-device-sim.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\network\check-wireguard.ps1
+
+
+如果评委追问“这些设备怎么来的”，你再说明：
+当前演示环境使用本地设备模拟服务模拟实训室内摄像机、采集设备、控制器接口，用于验证平台组网链路、传输链路和控制链路。后续接真实设备时，只需要把 statusUrl/controlUrl 切换为真实设备或内网 Agent 暴露的接口。
+
+组网也是
+服务器一般已经设置了开机自启，但演示前最好 SSH 到服务器执行一次：
+
+sudo -i
+
+systemctl restart wg-quick@wg-demo
+systemctl restart wg-demo-devices
+
+systemctl status wg-quick@wg-demo --no-pager -l
+systemctl status wg-demo-devices --no-pager -l
+
+wg show
+看到：
+
+wg-demo active
+wg-demo-devices active
+latest handshake 有
+
+就可以。
+2. Windows 打开 WireGuard
+
+打开 WireGuard 图形界面：
+
+启用 wg-demo
+停用 netmaker
+然后 PowerShell 测一下：
+
+ping 10.66.66.1
+& "C:\Program Files\WireGuard\wg.exe" show
+
+要看到：
+
+ping 0% 丢包
+wg-demo 有 latest handshake
+
+
+最短演示前流程
+
+赶时间时只做这几步：
+
+# 管理员 PowerShell 启动后端
+cd D:\bidding-demo-work\01-platform-source
+node backend/server.js
+
+另开普通 PowerShell：
+
+cd D:\bidding-demo-work\01-platform-source\frontend
+npx vite --host 0.0.0.0
+
+第三个 PowerShell：
+
+cd D:\bidding-demo-work\01-platform-source
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\network\reset-demo-state.ps1
+
+看到：
+
+READY ✅
+
+就打开页面开始演示。

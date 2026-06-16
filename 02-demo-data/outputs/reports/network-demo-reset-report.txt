@@ -1,0 +1,11 @@
+========================================
+ Phase 3.5 Demo Reset & Readiness Report
+ Generated: 2026-06-05 07:18:30
+ Verdict: READY
+========================================
+
+
+--- Raw wg show output (first 1000 chars) ---
+active=True, interfaces=wg-demo,netmaker, peers=1
+
+--- End of Report ---

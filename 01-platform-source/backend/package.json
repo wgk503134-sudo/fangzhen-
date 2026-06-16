@@ -1,0 +1,15 @@
+{
+  "name": "bidding-demo-backend",
+  "version": "0.5.0",
+  "description": "Bidding Demo Platform - Backend API Server (Phase 0.5)",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}

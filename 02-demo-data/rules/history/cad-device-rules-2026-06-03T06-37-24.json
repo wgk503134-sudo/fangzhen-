@@ -1,0 +1,35 @@
+{
+  "cableTypes": [
+    {
+      "key": "net",
+      "label": "N",
+      "labelZh": "������",
+      "color": "#333",
+      "enabled": true
+    }
+  ],
+  "deviceTypes": [
+    {
+      "key": "cam",
+      "label": "CAM",
+      "labelZh": "�����",
+      "category": "camera",
+      "enabled": true,
+      "ports": [
+        {
+          "id": "n",
+          "label": "N",
+          "cableTypes": [
+            "net"
+          ],
+          "side": "bottom",
+          "offset": 0
+        }
+      ]
+    }
+  ],
+  "connectionRules": [],
+  "version": "1.1",
+  "name": "test",
+  "updatedAt": "2026-06-03T06:37:24.487Z"
+}

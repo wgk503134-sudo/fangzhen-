@@ -1,0 +1,306 @@
+{
+  "startedAt": "2026-06-04T15:51:43.384Z",
+  "deploymentMode": "wireguard-only-single-ecs",
+  "serverPublicIp": "42.193.171.9",
+  "serverWireguardIp": "10.66.66.1",
+  "windowsWireguardIp": "10.66.66.2",
+  "interfaceName": "wg-demo",
+  "testResults": [
+    {
+      "step": 1,
+      "name": "WireGuard 状态检测",
+      "passed": false,
+      "active": false,
+      "handshake": false
+    },
+    {
+      "step": 2,
+      "name": "6 组全连通测试",
+      "passed": true,
+      "okCount": 18,
+      "totalCount": 18,
+      "groupResults": [
+        {
+          "groupId": "group-1",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:18081/status",
+              "port": 18081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 122,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"stream\": \"ok\",\n  \"timestamp\": \"2026-06-04T15:51:44.476Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:18082/status",
+              "port": 18082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 117,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"temperature\": 26.5,\n  \"humidity\": 52,\n  \"timestamp\": \"2026-06-04T15:51:44.593Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:18083/status",
+              "port": 18083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 117,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"uptime\": 3600,\n  \"timestamp\": \"2026-06-04T15:51:44.711Z\"\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-2",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:19081/status",
+              "port": 19081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 121,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"stream\": \"ok\",\n  \"timestamp\": \"2026-06-04T15:51:44.831Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:19082/status",
+              "port": 19082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 123,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"temperature\": 26.5,\n  \"humidity\": 52,\n  \"timestamp\": \"2026-06-04T15:51:44.955Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:19083/status",
+              "port": 19083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 120,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"uptime\": 3600,\n  \"timestamp\": \"2026-06-04T15:51:45.073Z\"\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-3",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:20081/status",
+              "port": 20081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 128,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"stream\": \"ok\",\n  \"timestamp\": \"2026-06-04T15:51:45.196Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:20082/status",
+              "port": 20082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 117,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"temperature\": 26.5,\n  \"humidity\": 52,\n  \"timestamp\": \"2026-06-04T15:51:45.319Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:20083/status",
+              "port": 20083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 117,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"uptime\": 3600,\n  \"timestamp\": \"2026-06-04T15:51:45.436Z\"\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-4",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:21081/status",
+              "port": 21081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 118,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"stream\": \"ok\",\n  \"timestamp\": \"2026-06-04T15:51:45.554Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:21082/status",
+              "port": 21082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 120,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"temperature\": 26.5,\n  \"humidity\": 52,\n  \"timestamp\": \"2026-06-04T15:51:45.674Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:21083/status",
+              "port": 21083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 117,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"uptime\": 3600,\n  \"timestamp\": \"2026-06-04T15:51:45.791Z\"\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-5",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:22081/status",
+              "port": 22081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 120,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"stream\": \"ok\",\n  \"timestamp\": \"2026-06-04T15:51:45.911Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:22082/status",
+              "port": 22082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 128,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"temperature\": 26.5,\n  \"humidity\": 52,\n  \"timestamp\": \"2026-06-04T15:51:46.038Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:22083/status",
+              "port": 22083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 122,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"uptime\": 3600,\n  \"timestamp\": \"2026-06-04T15:51:46.159Z\"\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-6",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:23081/status",
+              "port": 23081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 118,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"stream\": \"ok\",\n  \"timestamp\": \"2026-06-04T15:51:46.279Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:23082/status",
+              "port": 23082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 119,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"temperature\": 26.5,\n  \"humidity\": 52,\n  \"timestamp\": \"2026-06-04T15:51:46.398Z\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:23083/status",
+              "port": 23083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 122,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"uptime\": 3600,\n  \"timestamp\": \"2026-06-04T15:51:46.516Z\"\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "name": "传输测试",
+      "passed": true,
+      "okCount": 90,
+      "totalCount": 90,
+      "successRate": 100
+    },
+    {
+      "step": 4,
+      "name": "控制指令测试",
+      "passed": true,
+      "ctrlResults": [
+        {
+          "command": "query_status",
+          "url": "http://10.66.66.1:18083/control?cmd=query_status",
+          "port": 18083,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 139,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"controller\",\n  \"command\": \"query_status\",\n  \"executed\": true,\n  \"message\": \"Command query_status executed by group-1/controller\",\n  \"timestamp\":",
+          "message": "HTTP 200"
+        },
+        {
+          "command": "start_camera",
+          "url": "http://10.66.66.1:18083/control?cmd=start_camera",
+          "port": 18083,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 120,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"controller\",\n  \"command\": \"start_camera\",\n  \"executed\": true,\n  \"message\": \"Command start_camera executed by group-1/controller\",\n  \"timestamp\":",
+          "message": "HTTP 200"
+        },
+        {
+          "command": "stop_camera",
+          "url": "http://10.66.66.1:18083/control?cmd=stop_camera",
+          "port": 18083,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"controller\",\n  \"command\": \"stop_camera\",\n  \"executed\": true,\n  \"message\": \"Command stop_camera executed by group-1/controller\",\n  \"timestamp\": \"",
+          "message": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "name": "公网业务数据不可获取",
+      "passed": true,
+      "exposedPorts": 0,
+      "message": "公网直连无法获取设备业务数据"
+    },
+    {
+      "step": 6,
+      "name": "独占锁演示",
+      "passed": false,
+      "lockResults": [
+        {
+          "action": "reset",
+          "ok": true
+        },
+        {
+          "action": "userA-lock"
+        },
+        {
+          "action": "userB-conflict",
+          "ok": true
+        },
+        {
+          "action": "userA-unlock",
+          "ok": true
+        },
+        {
+          "action": "final-no-residual",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "finalConclusion": "PASS_WITH_MINOR",
+  "finishedAt": "2026-06-04T15:52:07.876Z",
+  "passedTests": 4,
+  "totalTests": 6
+}

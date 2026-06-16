@@ -1,0 +1,25 @@
+# Dependencies
+**/node_modules/
+**/__pycache__/
+*.pyc
+
+# External tools & installers (install locally, see config/tools.json)
+04-tools/
+03-installers/
+
+# Build output
+01-platform-source/frontend/dist/
+
+# Logs & runtime state
+**/*.log
+02-demo-data/outputs/logs/
+02-demo-data/outputs/network/device-sim-pids.json
+02-demo-data/outputs/network/exclusive-lock.json
+02-demo-data/outputs/network/consistency-snapshots/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/

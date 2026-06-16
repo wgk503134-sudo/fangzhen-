@@ -1,0 +1,33 @@
+﻿{
+  "workspaceRoot": "D:\\bidding-demo-work",
+  "platformSourceDir": "D:\\bidding-demo-work\\01-platform-source",
+  "demoDataDir": "D:\\bidding-demo-work\\02-demo-data",
+  "installersDir": "D:\\bidding-demo-work\\03-installers",
+  "toolsDir": "D:\\bidding-demo-work\\04-tools",
+
+  "blenderExe": "D:\\bidding-demo-work\\04-tools\\blender\\Blender\\blender.exe",
+  "gltfTransformExe": "D:\\bidding-demo-work\\04-tools\\npm-global\\gltf-transform.cmd",
+  "qcadExe": "D:\\bidding-demo-work\\04-tools\\qcad\\qcad-3.32.9-trial-win64-qt6\\qcad.exe",
+  "libreCadExe": "D:\\bidding-demo-work\\04-tools\\librecad\\LibreCAD.exe",
+
+  "verge3dDir": "D:\\bidding-demo-work\\04-tools\\verge3d\\Verge3D_for_Blender",
+  "verge3dAddonDir": "D:\\bidding-demo-work\\04-tools\\verge3d\\Verge3D_for_Blender\\addons\\verge3d",
+
+  "wireguardExe": "C:\\Program Files\\WireGuard\\wireguard.exe",
+  "wgExe": "C:\\Program Files\\WireGuard\\wg.exe",
+  "netclientExe": "",
+
+  "assetsDir": "D:\\bidding-demo-work\\02-demo-data\\assets",
+  "modelsDir": "D:\\bidding-demo-work\\02-demo-data\\assets\\models",
+  "cadSymbolsDir": "D:\\bidding-demo-work\\02-demo-data\\assets\\cad-symbols",
+  "deviceImagesDir": "D:\\bidding-demo-work\\02-demo-data\\assets\\device-images",
+
+  "outputsDir": "D:\\bidding-demo-work\\02-demo-data\\outputs",
+  "outputs3dDir": "D:\\bidding-demo-work\\02-demo-data\\outputs\\3d",
+  "outputsCadDir": "D:\\bidding-demo-work\\02-demo-data\\outputs\\cad",
+  "outputsDxfDir": "D:\\bidding-demo-work\\02-demo-data\\outputs\\dxf",
+  "outputsPdfDir": "D:\\bidding-demo-work\\02-demo-data\\outputs\\pdf",
+  "outputsCadLogsDir": "D:\\bidding-demo-work\\02-demo-data\\outputs\\logs\\cad",
+  "outputsNetworkDir": "D:\\bidding-demo-work\\02-demo-data\\outputs\\network",
+  "reportsDir": "D:\\bidding-demo-work\\02-demo-data\\outputs\\reports"
+}

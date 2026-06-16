@@ -1,0 +1,236 @@
+{
+  "version": "1.0",
+  "name": "Security Demo Device Rules v1",
+  "description": "Bidding demo security device wiring rules for CAD module",
+  "cableTypes": [
+    {
+      "key": "network",
+      "label": "NETWORK",
+      "labelZh": "网络线",
+      "color": "#3b7ddd"
+    },
+    {
+      "key": "power",
+      "label": "POWER",
+      "labelZh": "电源线",
+      "color": "#e67e22"
+    },
+    {
+      "key": "alarm",
+      "label": "ALARM",
+      "labelZh": "报警线",
+      "color": "#e74c3c"
+    },
+    {
+      "key": "access",
+      "label": "ACCESS",
+      "labelZh": "门禁线",
+      "color": "#27ae60"
+    }
+  ],
+  "deviceTypes": [
+    {
+      "key": "camera",
+      "label": "CAMERA",
+      "labelZh": "网络摄像机",
+      "category": "camera",
+      "icon": "&#x1F4F7;",
+      "ports": [
+        {
+          "id": "net",
+          "label": "NET",
+          "cableTypes": [
+            "network"
+          ],
+          "side": "bottom",
+          "offset": 0
+        },
+        {
+          "id": "pwr",
+          "label": "PWR",
+          "cableTypes": [
+            "power"
+          ],
+          "side": "bottom",
+          "offset": 0.3
+        }
+      ]
+    },
+    {
+      "key": "access",
+      "label": "ACCESS",
+      "labelZh": "门禁控制器",
+      "category": "access",
+      "icon": "&#x1F6AA;",
+      "ports": [
+        {
+          "id": "net",
+          "label": "NET",
+          "cableTypes": [
+            "network"
+          ],
+          "side": "bottom",
+          "offset": 0
+        },
+        {
+          "id": "pwr",
+          "label": "PWR",
+          "cableTypes": [
+            "power"
+          ],
+          "side": "bottom",
+          "offset": 0.3
+        },
+        {
+          "id": "acc",
+          "label": "ACC",
+          "cableTypes": [
+            "access"
+          ],
+          "side": "left",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "key": "detector",
+      "label": "DETECTOR",
+      "labelZh": "红外探测器",
+      "category": "detector",
+      "icon": "&#x1F3AF;",
+      "ports": [
+        {
+          "id": "alm",
+          "label": "ALM",
+          "cableTypes": [
+            "alarm"
+          ],
+          "side": "bottom",
+          "offset": 0
+        },
+        {
+          "id": "pwr",
+          "label": "PWR",
+          "cableTypes": [
+            "power"
+          ],
+          "side": "bottom",
+          "offset": 0.3
+        }
+      ]
+    },
+    {
+      "key": "alarm",
+      "label": "ALARM",
+      "labelZh": "报警主机",
+      "category": "alarm",
+      "icon": "&#x1F6A8;",
+      "ports": [
+        {
+          "id": "alm",
+          "label": "ALM",
+          "cableTypes": [
+            "alarm"
+          ],
+          "side": "bottom",
+          "offset": 0
+        },
+        {
+          "id": "pwr",
+          "label": "PWR",
+          "cableTypes": [
+            "power"
+          ],
+          "side": "bottom",
+          "offset": 0.3
+        },
+        {
+          "id": "net",
+          "label": "NET",
+          "cableTypes": [
+            "network"
+          ],
+          "side": "left",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "key": "switch",
+      "label": "SWITCH",
+      "labelZh": "网络交换机",
+      "category": "switch",
+      "icon": "&#x1F5A5;",
+      "ports": [
+        {
+          "id": "net1",
+          "label": "NET1",
+          "cableTypes": [
+            "network"
+          ],
+          "side": "bottom",
+          "offset": -0.2
+        },
+        {
+          "id": "net2",
+          "label": "NET2",
+          "cableTypes": [
+            "network"
+          ],
+          "side": "bottom",
+          "offset": 0.2
+        }
+      ]
+    }
+  ],
+  "connectionRules": [
+    {
+      "src": "camera",
+      "srcPort": "net",
+      "tgt": "switch",
+      "tgtPort": "net1",
+      "cableType": "network"
+    },
+    {
+      "src": "camera",
+      "srcPort": "net",
+      "tgt": "switch",
+      "tgtPort": "net2",
+      "cableType": "network"
+    },
+    {
+      "src": "detector",
+      "srcPort": "alm",
+      "tgt": "alarm",
+      "tgtPort": "alm",
+      "cableType": "alarm"
+    },
+    {
+      "src": "detector",
+      "srcPort": "pwr",
+      "tgt": "alarm",
+      "tgtPort": "pwr",
+      "cableType": "power"
+    },
+    {
+      "src": "alarm",
+      "srcPort": "net",
+      "tgt": "switch",
+      "tgtPort": "net1",
+      "cableType": "network"
+    },
+    {
+      "src": "alarm",
+      "srcPort": "net",
+      "tgt": "switch",
+      "tgtPort": "net2",
+      "cableType": "network"
+    }
+  ],
+  "routingRules": {
+    "minDistance": 30,
+    "parallelOffset": 12,
+    "labelPosition": "midpoint",
+    "portOffsetScale": 28
+  }
+}

@@ -1,0 +1,63 @@
+OVERVIEW
+ ────────────────────────────────────────────
+key,value
+version,2.0
+generator,glTF-Transform v4.3.0
+extensionsUsed,"EXT_meshopt_compression, KHR_mesh_quantization"
+extensionsRequired,"EXT_meshopt_compression, KHR_mesh_quantization"
+
+
+
+
+ SCENES
+ ────────────────────────────────────────────
+#,name,rootName,bboxMin,bboxMax,renderVertexCount,uploadVertexCount,uploadNaiveVertexCount
+0,Scene,security-camera,"-0.75, 0, -3.08","0.75, 1.69, 0.585",3924,2344,2584
+
+
+
+
+ MESHES
+ ────────────────────────────────────────────
+#,name,mode,meshPrimitives,glPrimitives,vertices,indices,attributes,instances,size
+0,Cube.001,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+1,Cylinder,TRIANGLES,1,124,192,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,3240
+2,Cylinder.001,TRIANGLES,1,92,144,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:f32",1,3000
+3,Sphere,TRIANGLES,1,960,1984,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,31552
+4,Cube.002,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+5,Cube.003,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+6,Cube.008,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+7,Cube.004,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+8,Cube.005,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+9,Cube.006,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+10,Cube.007,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+11,Cube.009,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+12,Cube.010,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+13,Cube.011,TRIANGLES,1,12,24,u16,"NORMAL:i8_norm, POSITION:i16_norm, TEXCOORD_0:u16_norm",1,384
+
+
+
+
+ MATERIALS
+ ────────────────────────────────────────────
+#,name,instances,textures,alphaMode,doubleSided
+0,cam_dark,1,,OPAQUE,✓
+1,cam_gray,1,,OPAQUE,✓
+2,cam_color,1,,OPAQUE,✓
+3,cam_lens,1,,OPAQUE,✓
+4,bench_top,2,,OPAQUE,✓
+5,bench_panel,1,,OPAQUE,✓
+6,bench_leg,4,,OPAQUE,✓
+7,tray_gray,3,,OPAQUE,✓
+
+
+
+
+ TEXTURES
+ ────────────────────────────────────────────
+No textures found.
+
+
+ ANIMATIONS
+ ────────────────────────────────────────────
+No animations found.

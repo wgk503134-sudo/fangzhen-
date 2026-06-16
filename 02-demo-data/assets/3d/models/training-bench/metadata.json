@@ -1,0 +1,1 @@
+{"deviceType":"training-bench","labelZh":"实训台","labelEn":"Training Bench","modelFile":"model.glb","dimensions":{"w":1.2,"h":0.84,"d":0.6},"mountTypes":["bench-top"],"ports3d":[],"referenceLevel":"generic-engineering-reference","sourceNotes":"Steel training bench table with shelf."}

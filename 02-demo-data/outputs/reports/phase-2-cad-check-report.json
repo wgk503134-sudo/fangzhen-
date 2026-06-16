@@ -1,0 +1,62 @@
+{
+  "reportTitle": "Phase 2 CAD Acceptance Report",
+  "generatedAt": "2026-06-03T01:55:26.788Z",
+  "verdict": "PASS_WITH_FALLBACK",
+  "failReasons": [],
+  "cadJson": {
+    "exists": true,
+    "sizeBytes": 4805,
+    "sizeKb": 4.7,
+    "mtime": "2026-06-03T01:55:23.599Z",
+    "path": "D:\\bidding-demo-work\\02-demo-data\\outputs\\cad\\cad-demo.json"
+  },
+  "objCount": 8,
+  "devCount": 4,
+  "wireCount": 4,
+  "dimCount": 0,
+  "layerCount": 4,
+  "dxf": {
+    "exists": true,
+    "sizeBytes": 1602,
+    "sizeKb": 1.6,
+    "mtime": "2026-06-03T01:55:24.748Z",
+    "path": "D:\\bidding-demo-work\\02-demo-data\\outputs\\dxf\\cad-demo-dxf-latest.dxf"
+  },
+  "dxfVerdict": "PASS",
+  "browserPdfLatest": {
+    "exists": true,
+    "sizeBytes": 5283305,
+    "sizeKb": 5159.5,
+    "mtime": "2026-06-03T01:55:19.848Z",
+    "path": "D:\\bidding-demo-work\\02-demo-data\\outputs\\pdf\\cad-demo-browser-latest.pdf"
+  },
+  "bpdfArchiveCount": 2,
+  "bpdfArchiveLatestName": "cad-security-wiring-building-automation-rules-v1-v10-20260603-095519.pdf",
+  "bpdfArchiveLatestSize": 5159.5,
+  "ruleActive": true,
+  "rulePath": "D:\\bidding-demo-work\\02-demo-data\\rules\\active\\cad-device-rules-active.json",
+  "ruleName": "Building Automation Rules v1",
+  "ruleVersion": "1.0",
+  "ruleCables": 4,
+  "ruleDevTypes": 5,
+  "ruleConnRules": 6,
+  "ruleValid": "PASS",
+  "features": [
+    "Draw Line",
+    "Draw Rect",
+    "Dimension",
+    "Layers",
+    "Device Drag",
+    "Device Symbols",
+    "Valid Wiring",
+    "Block Invalid",
+    "Save JSON",
+    "Export DXF (latest+archive)",
+    "Browser PDF (latest+archive)",
+    "Rules Upload",
+    "Rules Validate",
+    "Rules Activate",
+    "Multi-wire Offset",
+    "PDF Title Block Fixed"
+  ]
+}

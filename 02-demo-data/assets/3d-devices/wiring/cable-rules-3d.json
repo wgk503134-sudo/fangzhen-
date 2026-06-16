@@ -1,0 +1,101 @@
+{
+  "version": "1.2.0",
+  "description": "3D cable rules — Phase 1.2 realistic wiring",
+  "cableTypes": [
+    {
+      "key": "NETWORK",
+      "labelZh": "网络线",
+      "labelEn": "Network",
+      "color": "#2f7de1",
+      "colorRgb": [0.184, 0.490, 0.882],
+      "diameterMm": 6,
+      "radius3d": 0.003,
+      "usage": "网络通信，RJ45",
+      "curveMethod": "bezier"
+    },
+    {
+      "key": "POWER12",
+      "labelZh": "12V电源线",
+      "labelEn": "12V Power",
+      "color": "#f28c28",
+      "colorRgb": [0.949, 0.549, 0.157],
+      "diameterMm": 4,
+      "radius3d": 0.002,
+      "usage": "12V DC 电源",
+      "curveMethod": "bezier"
+    },
+    {
+      "key": "POWER24",
+      "labelZh": "24V电源线",
+      "labelEn": "24V Power",
+      "color": "#e67e22",
+      "colorRgb": [0.902, 0.494, 0.133],
+      "diameterMm": 4,
+      "radius3d": 0.002,
+      "usage": "24V DC 电源",
+      "curveMethod": "bezier"
+    },
+    {
+      "key": "POWER220",
+      "labelZh": "220V电源线",
+      "labelEn": "220V Power",
+      "color": "#8e5a2b",
+      "colorRgb": [0.557, 0.353, 0.169],
+      "diameterMm": 6,
+      "radius3d": 0.003,
+      "usage": "AC 220V 电源",
+      "curveMethod": "bezier"
+    },
+    {
+      "key": "RS485",
+      "labelZh": "RS485总线",
+      "labelEn": "RS485 Bus",
+      "color": "#8e44ad",
+      "colorRgb": [0.557, 0.267, 0.678],
+      "diameterMm": 5,
+      "radius3d": 0.0025,
+      "usage": "RS485 总线通信",
+      "curveMethod": "bezier"
+    },
+    {
+      "key": "ALARM",
+      "labelZh": "报警信号线",
+      "labelEn": "Alarm Signal",
+      "color": "#e53935",
+      "colorRgb": [0.898, 0.224, 0.208],
+      "diameterMm": 4,
+      "radius3d": 0.002,
+      "usage": "报警信号线",
+      "curveMethod": "bezier"
+    },
+    {
+      "key": "SENSOR",
+      "labelZh": "传感器信号线",
+      "labelEn": "Sensor Signal",
+      "color": "#2ca24f",
+      "colorRgb": [0.173, 0.635, 0.310],
+      "diameterMm": 4,
+      "radius3d": 0.002,
+      "usage": "传感器信号线",
+      "curveMethod": "bezier"
+    },
+    {
+      "key": "ACCESS",
+      "labelZh": "门禁控制线",
+      "labelEn": "Access Control",
+      "color": "#16a085",
+      "colorRgb": [0.086, 0.627, 0.522],
+      "diameterMm": 4,
+      "radius3d": 0.002,
+      "usage": "门禁控制线",
+      "curveMethod": "bezier"
+    }
+  ],
+  "routing": {
+    "staggerOffset": 0.008,
+    "curveHeight": 0.06,
+    "minSegmentLength": 0.02,
+    "labelFontSize": 0.018,
+    "labelOffsetY": 0.015
+  }
+}

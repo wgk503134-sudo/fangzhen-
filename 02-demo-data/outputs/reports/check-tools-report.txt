@@ -1,0 +1,84 @@
+﻿==============================================
+  Tool Check Report 鈥?2026-06-03 14:34:25
+==============================================
+
+Config: D:\bidding-demo-work\01-platform-source\config\tools.json
+
+--- Summary ---
+Total: 12  Pass: 11  Fail: 1  Skip: 0
+
+--- Detailed Results ---
+
+[PASS] Blender
+    Config Path : D:\bidding-demo-work\04-tools\blender\Blender\blender.exe
+    Exists      : True
+    Executable  : True
+    Version     : Blender 5.1.2
+
+[PASS] glTF-Transform
+    Config Path : D:\bidding-demo-work\04-tools\npm-global\gltf-transform.cmd
+    Exists      : True
+    Executable  : True
+    Version     : 4.3.0
+
+[PASS] QCAD
+    Config Path : D:\bidding-demo-work\04-tools\qcad\qcad-3.32.9-trial-win64-qt6\qcad.exe
+    Exists      : True
+    Executable  : True
+    Version     : Path check only, not executed
+
+[PASS] LibreCAD
+    Config Path : D:\bidding-demo-work\04-tools\librecad\LibreCAD.exe
+    Exists      : True
+    Executable  : True
+    Version     : Path check only, not executed
+
+[PASS] Verge3D Directory
+    Config Path : D:\bidding-demo-work\04-tools\verge3d\Verge3D_for_Blender
+    Exists      : True
+    Executable  : True
+    Version     : Path check only, not executed
+
+[PASS] Verge3D Addon Directory
+    Config Path : D:\bidding-demo-work\04-tools\verge3d\Verge3D_for_Blender\addons\verge3d
+    Exists      : True
+    Executable  : True
+    Version     : Path check only, not executed
+
+[PASS] WireGuard GUI
+    Config Path : C:\Program Files\WireGuard\wireguard.exe
+    Exists      : True
+    Executable  : True
+    Version     : Path check only, not executed
+
+[PASS] wg CLI (wireguard-tools)
+    Config Path : C:\Program Files\WireGuard\wg.exe
+    Exists      : True
+    Executable  : True
+    Version     : wireguard-tools v1.0.20260223 - https://git.zx2c4.com/wireguard-tools/
+
+[PASS] Node.js
+    Config Path : C:\Program Files\nodejs\node.exe
+    Exists      : True
+    Executable  : True
+    Version     : v26.1.0
+
+[PASS] npm
+    Config Path : C:\Program Files\nodejs\npm.cmd
+    Exists      : True
+    Executable  : True
+    Version     : 11.13.0
+
+[FAIL] netclient
+    Config Path : netclient (not found in PATH)
+    Exists      : False
+    Executable  : False
+    Error       : Not installed (optional for demo)
+
+[PASS] Netmaker API
+    Config Path : D:\bidding-demo-work\01-platform-source\scripts\..\config\network-demo.json
+    Exists      : True
+    Executable  : True
+    Version     : disabled (netmaker.enabled=false)
+
+==============================================

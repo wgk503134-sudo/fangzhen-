@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "type": "cad-project",
+  "objects": [
+    {
+      "id": "test",
+      "type": "device",
+      "x": 100,
+      "y": 200,
+      "deviceType": "camera",
+      "label": "����"
+    }
+  ],
+  "layers": [],
+  "viewport": {
+    "zoom": 1,
+    "offsetX": 0,
+    "offsetY": 0
+  }
+}

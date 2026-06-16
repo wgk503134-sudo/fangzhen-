@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "name": "Building Automation Rules v1",
+  "description": "Smart building device wiring rules — sensors, controllers, actuators",
+  "cableTypes": [
+    { "key": "ethernet", "label": "ETHERNET", "labelZh": "以太网线", "color": "#3498db" },
+    { "key": "rs485",    "label": "RS485",    "labelZh": "RS485总线", "color": "#9b59b6" },
+    { "key": "power24",  "label": "PWR24V",   "labelZh": "24V电源线", "color": "#e67e22" },
+    { "key": "sensor",   "label": "SENSOR",   "labelZh": "传感器线",  "color": "#2ecc71" }
+  ],
+  "deviceTypes": [
+    {
+      "key": "controller", "label": "CTRL", "labelZh": "楼宇控制器",
+      "category": "controller", "icon": "&#x1F5A5;",
+      "ports": [
+        { "id": "eth1",  "label": "ETH1", "cableTypes": ["ethernet"], "side": "bottom", "offset": -0.3 },
+        { "id": "eth2",  "label": "ETH2", "cableTypes": ["ethernet"], "side": "bottom", "offset": 0.3 },
+        { "id": "bus1",  "label": "BUS1", "cableTypes": ["rs485"],    "side": "left",   "offset": -0.2 },
+        { "id": "bus2",  "label": "BUS2", "cableTypes": ["rs485"],    "side": "left",   "offset": 0.2 }
+      ]
+    },
+    {
+      "key": "temp-sensor", "label": "TEMP", "labelZh": "温度传感器",
+      "category": "sensor", "icon": "&#x1F321;",
+      "ports": [
+        { "id": "bus",  "label": "BUS",  "cableTypes": ["rs485"],   "side": "bottom", "offset": 0.0 },
+        { "id": "pwr",  "label": "PWR",  "cableTypes": ["power24"], "side": "bottom", "offset": 0.3 }
+      ]
+    },
+    {
+      "key": "humidity", "label": "HUM", "labelZh": "湿度传感器",
+      "category": "sensor", "icon": "&#x1F4A7;",
+      "ports": [
+        { "id": "bus",  "label": "BUS",  "cableTypes": ["rs485"],   "side": "bottom", "offset": 0.0 },
+        { "id": "pwr",  "label": "PWR",  "cableTypes": ["power24"], "side": "bottom", "offset": 0.3 }
+      ]
+    },
+    {
+      "key": "valve", "label": "VALVE", "labelZh": "电动调节阀",
+      "category": "actuator", "icon": "&#x1F527;",
+      "ports": [
+        { "id": "ctrl", "label": "CTRL", "cableTypes": ["sensor"],  "side": "bottom", "offset": 0.0 },
+        { "id": "pwr",  "label": "PWR",  "cableTypes": ["power24"], "side": "bottom", "offset": 0.3 }
+      ]
+    },
+    {
+      "key": "fan", "label": "FAN", "labelZh": "变频风机",
+      "category": "actuator", "icon": "&#x1F32C;",
+      "ports": [
+        { "id": "ctrl", "label": "CTRL", "cableTypes": ["sensor"],  "side": "bottom", "offset": 0.0 },
+        { "id": "pwr",  "label": "PWR",  "cableTypes": ["power24"], "side": "bottom", "offset": 0.3 }
+      ]
+    }
+  ],
+  "connectionRules": [
+    { "src": "controller",  "srcPort": "eth1", "tgt": "controller", "tgtPort": "eth2", "cableType": "ethernet" },
+    { "src": "controller",  "srcPort": "bus1", "tgt": "temp-sensor","tgtPort": "bus",  "cableType": "rs485" },
+    { "src": "controller",  "srcPort": "bus2", "tgt": "humidity",  "tgtPort": "bus",  "cableType": "rs485" },
+    { "src": "temp-sensor", "srcPort": "bus",  "tgt": "humidity",  "tgtPort": "bus",  "cableType": "rs485" },
+    { "src": "controller",  "srcPort": "bus1", "tgt": "valve",     "tgtPort": "ctrl", "cableType": "sensor" },
+    { "src": "controller",  "srcPort": "bus2", "tgt": "fan",       "tgtPort": "ctrl", "cableType": "sensor" }
+  ],
+  "routingRules": {
+    "minDistance": 40,
+    "parallelOffset": 14,
+    "labelPosition": "midpoint",
+    "portOffsetScale": 28
+  }
+}

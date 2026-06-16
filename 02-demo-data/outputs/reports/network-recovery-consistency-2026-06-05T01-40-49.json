@@ -1,0 +1,70 @@
+{
+  "success": true,
+  "result": "FAIL",
+  "passed": false,
+  "recoverySeconds": 1.1,
+  "thresholdSeconds": 30,
+  "configConsistent": true,
+  "configHashBefore": "41f3e0262491d775",
+  "configHashAfter": "41f3e0262491d775",
+  "restoredDevices": 18,
+  "totalDevices": 18,
+  "dataLossCount": 13,
+  "duplicateCount": 0,
+  "outOfOrderCount": 0,
+  "syncedRecords": 18,
+  "steps": [
+    {
+      "step": "config-snapshot-before",
+      "ok": true,
+      "detail": "configHash=41f3e0262491d775"
+    },
+    {
+      "step": "record-lastseq-before",
+      "ok": true,
+      "detail": "18/18 devices recorded"
+    },
+    {
+      "step": "stop-wg-service",
+      "ok": true,
+      "detail": "WireGuardTunnel$wg-demo stopped"
+    },
+    {
+      "step": "disconnect-detected",
+      "ok": true,
+      "detail": "confirmed"
+    },
+    {
+      "step": "disconnect-wait",
+      "ok": true,
+      "detail": "8s disconnect period — devices continue generating data on ECS"
+    },
+    {
+      "step": "start-wg-service",
+      "ok": true,
+      "detail": "WireGuardTunnel$wg-demo started"
+    },
+    {
+      "step": "recovery-detected",
+      "ok": true,
+      "detail": "1.1s"
+    },
+    {
+      "step": "connectivity-restored",
+      "ok": true,
+      "detail": "18/18 devices online"
+    },
+    {
+      "step": "config-consistency",
+      "ok": true,
+      "detail": "before=41f3e0262491d775 after=41f3e0262491d775"
+    },
+    {
+      "step": "data-consistency",
+      "ok": false,
+      "detail": "dataLoss=13 dup=0 ooo=0 synced=18/18"
+    }
+  ],
+  "startedAt": "2026-06-05T01:40:27.512Z",
+  "finishedAt": "2026-06-05T01:40:49.821Z"
+}

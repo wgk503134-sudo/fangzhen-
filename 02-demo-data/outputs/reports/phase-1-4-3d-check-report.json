@@ -1,0 +1,211 @@
+{
+  "phase": "1.4",
+  "title": "3D Module — Asset Library Integration",
+  "generatedAt": "2026-06-03T08:55:22.204Z",
+  "verdict": "WARNING",
+  "summary": "WARNING — 9/9 assets OK, 9 devices, 0 connections, 13 ports",
+  "issues": [
+    "9 devices use procedural fallback"
+  ],
+  "assets": {
+    "count": 9,
+    "withModel": 9,
+    "withMetadata": 9,
+    "failed": 0,
+    "totalSizeKb": 358.9,
+    "list": [
+      {
+        "deviceType": "access-controller",
+        "labelZh": "门禁控制器",
+        "modelSizeKb": 25.5,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 3,
+        "mountTypes": [
+          "wall-panel",
+          "rack-area"
+        ]
+      },
+      {
+        "deviceType": "alarm-host",
+        "labelZh": "报警主机",
+        "modelSizeKb": 109.9,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 3,
+        "mountTypes": [
+          "wall-panel",
+          "rack-area"
+        ]
+      },
+      {
+        "deviceType": "cable-tray",
+        "labelZh": "线槽",
+        "modelSizeKb": 10.6,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 0,
+        "mountTypes": [
+          "cable-tray-zone"
+        ]
+      },
+      {
+        "deviceType": "camera",
+        "labelZh": "网络摄像机",
+        "modelSizeKb": 39.7,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 2,
+        "mountTypes": [
+          "wall-panel",
+          "pole-zone"
+        ]
+      },
+      {
+        "deviceType": "ir-sensor",
+        "labelZh": "红外探测器",
+        "modelSizeKb": 51.2,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 2,
+        "mountTypes": [
+          "wall-panel",
+          "corner-zone"
+        ]
+      },
+      {
+        "deviceType": "rack",
+        "labelZh": "机柜/弱电箱",
+        "modelSizeKb": 4.9,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 0,
+        "mountTypes": [
+          "rack-area"
+        ]
+      },
+      {
+        "deviceType": "switch",
+        "labelZh": "网络交换机",
+        "modelSizeKb": 78.6,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 3,
+        "mountTypes": [
+          "rack-area",
+          "bench-top"
+        ]
+      },
+      {
+        "deviceType": "training-bench",
+        "labelZh": "实训台",
+        "modelSizeKb": 9.5,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 0,
+        "mountTypes": [
+          "bench-top"
+        ]
+      },
+      {
+        "deviceType": "wall-panel",
+        "labelZh": "墙面安装板",
+        "modelSizeKb": 29,
+        "modelExists": true,
+        "metadataOk": true,
+        "portCount": 0,
+        "mountTypes": [
+          "wall-panel"
+        ]
+      }
+    ]
+  },
+  "scene": {
+    "version": "1.4.0",
+    "assetBased": true,
+    "deviceCount": 9,
+    "connectionCount": 0,
+    "portCount": 13,
+    "importedModelCount": 0,
+    "proceduralFallbackCount": 9,
+    "usesRealAssetModels": true,
+    "hasProceduralFallback": true,
+    "devices": [
+      {
+        "id": "wall-panel-01",
+        "deviceType": "wall-panel",
+        "labelZh": "墙面安装板",
+        "mountZone": "wall-panel",
+        "hasModelPath": false
+      },
+      {
+        "id": "training-bench-01",
+        "deviceType": "training-bench",
+        "labelZh": "实训台",
+        "mountZone": "bench-top",
+        "hasModelPath": false
+      },
+      {
+        "id": "rack-01",
+        "deviceType": "rack",
+        "labelZh": "机柜/弱电箱",
+        "mountZone": "rack-area",
+        "hasModelPath": false
+      },
+      {
+        "id": "cable-tray-01",
+        "deviceType": "cable-tray",
+        "labelZh": "线槽",
+        "mountZone": "cable-tray-zone",
+        "hasModelPath": false
+      },
+      {
+        "id": "camera-01",
+        "deviceType": "camera",
+        "labelZh": "网络摄像机",
+        "mountZone": "wall-panel",
+        "hasModelPath": false
+      },
+      {
+        "id": "switch-01",
+        "deviceType": "switch",
+        "labelZh": "网络交换机",
+        "mountZone": "rack-area",
+        "hasModelPath": false
+      },
+      {
+        "id": "ir-sensor-01",
+        "deviceType": "ir-sensor",
+        "labelZh": "红外探测器",
+        "mountZone": "wall-panel",
+        "hasModelPath": false
+      },
+      {
+        "id": "alarm-host-01",
+        "deviceType": "alarm-host",
+        "labelZh": "报警主机",
+        "mountZone": "wall-panel",
+        "hasModelPath": false
+      },
+      {
+        "id": "access-controller-01",
+        "deviceType": "access-controller",
+        "labelZh": "门禁控制器",
+        "mountZone": "wall-panel",
+        "hasModelPath": false
+      }
+    ],
+    "connections": []
+  },
+  "compression": {
+    "originalSizeKb": 99.8,
+    "compressedSizeKb": 32.4,
+    "compressionRatio": 32.4,
+    "targetMet": true
+  },
+  "assetCheck": {
+    "verdict": "WARNING",
+    "summary": "47 PASS, 4 WARNING, 0 FAIL across 9 devices",
+    "jsonReport": "D:\\bidding-demo-work\\02-demo-data\\outputs\\reports\\phase-1-4-3d-assets-check.json"
+  }
+}

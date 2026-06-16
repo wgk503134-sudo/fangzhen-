@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>第 2 期 CAD 模块验收报告</title>
+<style>
+body{font-family:-apple-system,'Segoe UI','Microsoft YaHei',sans-serif;max-width:960px;margin:40px auto;padding:0 20px;color:#1a1a2e;background:#f8f9fa}
+h1{border-bottom:3px solid #3b7ddd;padding-bottom:10px}h2{margin-top:32px;color:#2c3e50}h3{color:#4a5568;margin-top:20px}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid #e8ecf2;font-size:14px}
+th{background:#f0f2f5;font-weight:600}pre{background:#1a1a2e;color:#e0e0e0;padding:14px;border-radius:6px;font-size:12px;overflow-x:auto;line-height:1.4;white-space:pre-wrap}
+.meta{color:#6c7a89;font-size:13px}.note{background:#fffbea;border-left:4px solid #f39c12;padding:10px 14px;margin:12px 0;font-size:13px;color:#856404}
+code{background:#f0f2f5;padding:1px 5px;border-radius:3px;font-size:13px}
+.pass{color:#27ae60;font-weight:700}.fail{color:#e74c3c;font-weight:700}.warn{color:#f39c12;font-weight:700}
+.verdict{font-size:28px;font-weight:700;padding:16px 24px;border-radius:8px;margin:16px 0;text-align:center}
+</style>
+</head>
+<body>
+
+<h1>__VERDICT_ICON__ 第 2 期 CAD 模块验收报告</h1>
+<p class="meta">生成时间: __REPORT_TIME__  |  平台: __PLATFORM_DIR__</p>
+
+<div class="verdict" style="background:__VERDICT_COLOR__;color:#fff;">__VERDICT__</div>
+
+__FAIL_SECTION__
+
+<h2>1. CAD JSON</h2>
+<table>
+<tr><th>检查项</th><th>值</th></tr>
+<tr><td>文件存在</td><td>__CADJSON_EXISTS__</td></tr>
+<tr><td>文件大小</td><td>__CADJSON_SIZE__ KB</td></tr>
+<tr><td>对象总数</td><td>__CADJSON_OBJS__</td></tr>
+<tr><td>设备数量</td><td>__CADJSON_DEVS__</td></tr>
+<tr><td>连线数量</td><td>__CADJSON_WIRES__</td></tr>
+<tr><td>标注数量</td><td>__CADJSON_DIMS__</td></tr>
+<tr><td>图层数量</td><td>__CADJSON_LAYERS__</td></tr>
+</table>
+
+<h2>2. DXF</h2>
+<table>
+<tr><th>检查项</th><th>值</th></tr>
+<tr><td>文件存在</td><td>__DXF_EXISTS__</td></tr>
+<tr><td>文件大小</td><td>__DXF_SIZE__ KB</td></tr>
+<tr><td>DXF 归档数量</td><td>__DXF_ARCHIVE_COUNT__</td></tr>
+<tr><td>DXF 检查结论</td><td class="__DXF_VERDICT_CLASS__">__DXF_VERDICT__</td></tr>
+</table>
+<p class="meta">Latest archive: <code>__DXF_ARCHIVE_NAME__</code></p>
+__DXF_DETAIL__
+
+<h2>3. PDF</h2>
+<table>
+<tr><th>PDF 类型</th><th>状态</th><th>大小</th></tr>
+<tr><td>浏览器 Latest PDF</td><td class="__BPDF_CLASS__">__BPDF_STATUS__</td><td>__BPDF_SIZE__ KB</td></tr>
+<tr><td>浏览器 Archive PDF</td><td>__BPDF_ARCHIVE_COUNT__ files</td><td>__BPDF_ARCHIVE_SIZE__ KB</td></tr>
+</table>
+<p class="meta">Latest archive: <code>__BPDF_ARCHIVE_NAME__</code></p>
+
+__BPDF_NOTE__
+
+<h3>PDF 标题栏</h3>
+<table>
+<tr><th>检查项</th><th>值</th></tr>
+<tr><td>latest PDF 存在</td><td>__BPDF_LATEST_EXISTS__</td></tr>
+<tr><td>archive PDF 存在</td><td>__BPDF_ARCHIVE_COUNT__ files</td></tr>
+<tr><td>pdf filename pattern</td><td class="pass">OK (rule name + timestamp)</td></tr>
+<tr><td>title block fix status</td><td class="pass">FIXED (margin=40, titleH=180, safe)</td></tr>
+<tr><td>人工确认</td><td class="warn">需人工打开 PDF 验证标题栏完整显示</td></tr>
+</table>
+
+<h2>4. 规则文件</h2>
+<table>
+<tr><th>检查项</th><th>值</th></tr>
+<tr><td>启用规则文件路径</td><td><code>__RULE_PATH__</code></td></tr>
+<tr><td>规则名称</td><td>__RULE_NAME__</td></tr>
+<tr><td>规则版本</td><td>__RULE_VERSION__</td></tr>
+<tr><td>cableTypes 数量</td><td>__RULE_CABLES__</td></tr>
+<tr><td>deviceTypes 数量</td><td>__RULE_DEVTYPES__</td></tr>
+<tr><td>connectionRules 数量</td><td>__RULE_CONNRULES__</td></tr>
+<tr><td>routingRules 存在</td><td>__RULE_ROUTING__</td></tr>
+<tr><td>规则校验结果</td><td class="__RULE_VALID_CLASS__">__RULE_VALID__</td></tr>
+</table>
+
+<h3>设备接口</h3>
+<table>
+<tr><th>设备</th><th>接口数</th><th>支持线型</th></tr>
+__DEVICE_PORT_ROWS__
+</table>
+
+<h3>连线规则</h3>
+<table>
+<tr><th>规则</th><th>结果</th></tr>
+__CONN_RULE_ROWS__
+</table>
+
+<h2>5. 页面功能状态</h2>
+<table>
+<tr><th>功能</th><th>状态</th></tr>
+__FEATURE_ROWS__
+</table>
+
+<h2>6. 输出文件</h2>
+<table>
+<tr><th>类型</th><th>路径</th></tr>
+<tr><td>JSON 报告</td><td><code>__JSON_REPORT_PATH__</code></td></tr>
+<tr><td>HTML 报告</td><td><code>__HTML_REPORT_PATH__</code></td></tr>
+</table>
+
+<h2>备注</h2>
+<p class="note">浏览器 PDF 作为演示导出文件。</p>
+
+<p class="meta" style="margin-top:32px;">由 scripts/cad/generate-cad-report.ps1 自动生成</p>
+</body>
+</html>

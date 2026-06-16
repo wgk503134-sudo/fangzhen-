@@ -1,0 +1,184 @@
+{
+  "version": "1.2.0",
+  "description": "3D device asset manifest — Phase 1.2 realistic device library",
+  "devices": [
+    {
+      "id": "camera-ip-01",
+      "labelZh": "网络摄像机",
+      "labelEn": "IP Camera",
+      "category": "camera",
+      "fallbackType": "camera",
+      "sizeMm": { "w": 120, "h": 70, "d": 70 },
+      "mountTypes": ["wall-mount", "pole-mount", "ceiling-mount"],
+      "glbModel": "models-glb/camera-ip-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "lan", "label": "LAN", "cableTypes": ["NETWORK"], "position": { "x": 0, "y": 0.01, "z": 0.06 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "rear" },
+        { "id": "power", "label": "PWR", "cableTypes": ["POWER12"], "position": { "x": 0.02, "y": 0.01, "z": 0.06 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "rear" }
+      ],
+      "colorTheme": "#3b7ddd"
+    },
+    {
+      "id": "switch-8port-01",
+      "labelZh": "8口网络交换机",
+      "labelEn": "8-Port Switch",
+      "category": "switch",
+      "fallbackType": "switch",
+      "sizeMm": { "w": 220, "h": 120, "d": 35 },
+      "mountTypes": ["rack-mount", "desk-mount"],
+      "glbModel": "models-glb/switch-8port-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "lan1", "label": "LAN1", "cableTypes": ["NETWORK"], "position": { "x": -0.07, "y": 0.06, "z": 0.018 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "lan2", "label": "LAN2", "cableTypes": ["NETWORK"], "position": { "x": -0.05, "y": 0.06, "z": 0.018 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "lan3", "label": "LAN3", "cableTypes": ["NETWORK"], "position": { "x": -0.03, "y": 0.06, "z": 0.018 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "lan4", "label": "LAN4", "cableTypes": ["NETWORK"], "position": { "x": -0.01, "y": 0.06, "z": 0.018 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "lan5", "label": "LAN5", "cableTypes": ["NETWORK"], "position": { "x": 0.01, "y": 0.06, "z": 0.018 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "lan6", "label": "LAN6", "cableTypes": ["NETWORK"], "position": { "x": 0.03, "y": 0.06, "z": 0.018 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "lan7", "label": "LAN7", "cableTypes": ["NETWORK"], "position": { "x": 0.05, "y": 0.06, "z": 0.018 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "lan8", "label": "LAN8", "cableTypes": ["NETWORK"], "position": { "x": 0.07, "y": 0.06, "z": 0.018 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "power", "label": "PWR", "cableTypes": ["POWER220"], "position": { "x": 0.09, "y": 0.06, "z": -0.015 }, "normal": { "x": 0, "y": 0, "z": -1 }, "side": "rear" }
+      ],
+      "colorTheme": "#27ae60"
+    },
+    {
+      "id": "access-controller-01",
+      "labelZh": "门禁控制器",
+      "labelEn": "Access Controller",
+      "category": "access",
+      "fallbackType": "access-controller",
+      "sizeMm": { "w": 180, "h": 120, "d": 35 },
+      "mountTypes": ["wall-mount", "rack-mount"],
+      "glbModel": "models-glb/access-controller-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "lan", "label": "LAN", "cableTypes": ["NETWORK"], "position": { "x": 0.07, "y": 0.04, "z": 0.018 }, "normal": { "x": 1, "y": 0, "z": 0 }, "side": "right" },
+        { "id": "rs485", "label": "RS485", "cableTypes": ["RS485"], "position": { "x": 0.07, "y": 0.0, "z": 0.018 }, "normal": { "x": 1, "y": 0, "z": 0 }, "side": "right" },
+        { "id": "access", "label": "ACCESS", "cableTypes": ["ACCESS"], "position": { "x": 0.07, "y": -0.04, "z": 0.018 }, "normal": { "x": 1, "y": 0, "z": 0 }, "side": "right" },
+        { "id": "power", "label": "PWR", "cableTypes": ["POWER12"], "position": { "x": -0.07, "y": 0.04, "z": 0.018 }, "normal": { "x": -1, "y": 0, "z": 0 }, "side": "left" }
+      ],
+      "colorTheme": "#e67e22"
+    },
+    {
+      "id": "ir-detector-01",
+      "labelZh": "红外探测器",
+      "labelEn": "IR Detector",
+      "category": "detector",
+      "fallbackType": "ir-detector",
+      "sizeMm": { "w": 90, "h": 60, "d": 45 },
+      "mountTypes": ["wall-mount", "corner-mount"],
+      "glbModel": "models-glb/ir-detector-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "alarm", "label": "ALARM", "cableTypes": ["ALARM"], "position": { "x": 0.03, "y": 0.0, "z": -0.022 }, "normal": { "x": 0, "y": 0, "z": -1 }, "side": "rear" },
+        { "id": "tamper", "label": "TMPR", "cableTypes": ["ALARM"], "position": { "x": -0.03, "y": 0.0, "z": -0.022 }, "normal": { "x": 0, "y": 0, "z": -1 }, "side": "rear" },
+        { "id": "power", "label": "PWR", "cableTypes": ["POWER12"], "position": { "x": 0.0, "y": -0.02, "z": -0.022 }, "normal": { "x": 0, "y": 0, "z": -1 }, "side": "rear" }
+      ],
+      "colorTheme": "#e74c3c"
+    },
+    {
+      "id": "alarm-host-01",
+      "labelZh": "报警主机",
+      "labelEn": "Alarm Host",
+      "category": "alarm",
+      "fallbackType": "alarm-host",
+      "sizeMm": { "w": 260, "h": 180, "d": 50 },
+      "mountTypes": ["wall-mount", "desk-mount"],
+      "glbModel": "models-glb/alarm-host-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "alarm1", "label": "ALM1", "cableTypes": ["ALARM"], "position": { "x": -0.10, "y": -0.06, "z": 0.025 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" },
+        { "id": "alarm2", "label": "ALM2", "cableTypes": ["ALARM"], "position": { "x": -0.07, "y": -0.06, "z": 0.025 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" },
+        { "id": "alarm3", "label": "ALM3", "cableTypes": ["ALARM"], "position": { "x": -0.04, "y": -0.06, "z": 0.025 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" },
+        { "id": "alarm4", "label": "ALM4", "cableTypes": ["ALARM"], "position": { "x": -0.01, "y": -0.06, "z": 0.025 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" },
+        { "id": "rs485", "label": "RS485", "cableTypes": ["RS485"], "position": { "x": 0.06, "y": -0.06, "z": 0.025 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" },
+        { "id": "lan", "label": "LAN", "cableTypes": ["NETWORK"], "position": { "x": 0.10, "y": -0.06, "z": 0.025 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" },
+        { "id": "power", "label": "PWR", "cableTypes": ["POWER220"], "position": { "x": 0.12, "y": -0.06, "z": 0.025 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" }
+      ],
+      "colorTheme": "#8e44ad"
+    },
+    {
+      "id": "temp-humidity-sensor-01",
+      "labelZh": "温湿度传感器",
+      "labelEn": "Temp/Humidity Sensor",
+      "category": "sensor",
+      "fallbackType": "temp-humidity-sensor",
+      "sizeMm": { "w": 80, "h": 80, "d": 30 },
+      "mountTypes": ["wall-mount"],
+      "glbModel": "models-glb/temp-humidity-sensor-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "rs485", "label": "RS485", "cableTypes": ["RS485"], "position": { "x": 0.03, "y": -0.04, "z": -0.015 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" },
+        { "id": "power", "label": "PWR", "cableTypes": ["POWER24"], "position": { "x": -0.03, "y": -0.04, "z": -0.015 }, "normal": { "x": 0, "y": -1, "z": 0 }, "side": "bottom" }
+      ],
+      "colorTheme": "#3498db"
+    },
+    {
+      "id": "building-controller-01",
+      "labelZh": "楼宇控制器",
+      "labelEn": "Building Controller",
+      "category": "controller",
+      "fallbackType": "building-controller",
+      "sizeMm": { "w": 160, "h": 110, "d": 60 },
+      "mountTypes": ["rack-mount", "wall-mount"],
+      "glbModel": "models-glb/building-controller-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "lan", "label": "LAN", "cableTypes": ["NETWORK"], "position": { "x": 0.05, "y": 0.05, "z": 0.03 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "front" },
+        { "id": "rs485a", "label": "485A", "cableTypes": ["RS485"], "position": { "x": -0.04, "y": -0.03, "z": 0.03 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "bottom" },
+        { "id": "rs485b", "label": "485B", "cableTypes": ["RS485"], "position": { "x": -0.01, "y": -0.03, "z": 0.03 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "bottom" },
+        { "id": "dio", "label": "DIO", "cableTypes": ["SENSOR"], "position": { "x": 0.02, "y": -0.03, "z": 0.03 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "bottom" },
+        { "id": "power", "label": "PWR", "cableTypes": ["POWER24"], "position": { "x": 0.06, "y": -0.03, "z": 0.03 }, "normal": { "x": 0, "y": 0, "z": 1 }, "side": "bottom" }
+      ],
+      "colorTheme": "#2c3e50"
+    },
+    {
+      "id": "electric-valve-01",
+      "labelZh": "电动调节阀",
+      "labelEn": "Electric Valve",
+      "category": "valve",
+      "fallbackType": "electric-valve",
+      "sizeMm": { "w": 120, "h": 100, "d": 150 },
+      "mountTypes": ["pipe-mount"],
+      "glbModel": "models-glb/electric-valve-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "control", "label": "CTRL", "cableTypes": ["SENSOR"], "position": { "x": 0.05, "y": 0.07, "z": 0 }, "normal": { "x": 1, "y": 0, "z": 0 }, "side": "top" },
+        { "id": "power", "label": "PWR", "cableTypes": ["POWER24"], "position": { "x": -0.05, "y": 0.07, "z": 0 }, "normal": { "x": -1, "y": 0, "z": 0 }, "side": "top" }
+      ],
+      "colorTheme": "#f39c12"
+    },
+    {
+      "id": "cable-tray-01",
+      "labelZh": "线槽",
+      "labelEn": "Cable Tray",
+      "category": "infra",
+      "fallbackType": "cable-tray",
+      "sizeMm": { "w": 2000, "h": 100, "d": 50 },
+      "mountTypes": ["ceiling-mount", "wall-mount"],
+      "glbModel": "models-glb/cable-tray-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "start", "label": "START", "cableTypes": [], "position": { "x": -0.95, "y": 0.05, "z": 0 }, "normal": { "x": -1, "y": 0, "z": 0 }, "side": "end" },
+        { "id": "end", "label": "END", "cableTypes": [], "position": { "x": 0.95, "y": 0.05, "z": 0 }, "normal": { "x": 1, "y": 0, "z": 0 }, "side": "end" }
+      ],
+      "colorTheme": "#95a5a6"
+    },
+    {
+      "id": "training-bench-01",
+      "labelZh": "实训台",
+      "labelEn": "Training Bench",
+      "category": "infra",
+      "fallbackType": "training-bench",
+      "sizeMm": { "w": 1200, "h": 700, "d": 1600 },
+      "mountTypes": ["floor-mount"],
+      "glbModel": "models-glb/training-bench-01.glb",
+      "hasRealModel": false,
+      "ports": [
+        { "id": "powerIn", "label": "AC-IN", "cableTypes": ["POWER220"], "position": { "x": -0.55, "y": 0.45, "z": 0.05 }, "normal": { "x": -1, "y": 0, "z": 0 }, "side": "left" },
+        { "id": "networkIn", "label": "NET", "cableTypes": ["NETWORK"], "position": { "x": -0.55, "y": 0.35, "z": 0.05 }, "normal": { "x": -1, "y": 0, "z": 0 }, "side": "left" }
+      ],
+      "colorTheme": "#7f8c8d"
+    }
+  ]
+}

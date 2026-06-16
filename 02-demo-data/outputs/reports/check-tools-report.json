@@ -1,0 +1,144 @@
+﻿{
+    "summary":  {
+                    "pass":  11,
+                    "skipped":  0,
+                    "fail":  1,
+                    "total":  12
+                },
+    "generatedAt":  "2026-06-03 14:34:25 +08:00",
+    "configFile":  "D:\\bidding-demo-work\\01-platform-source\\config\\tools.json",
+    "results":  [
+                    {
+                        "version":  "Blender 5.1.2",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "Blender",
+                        "status":  "PASSED",
+                        "exitCode":  0,
+                        "configPath":  "D:\\bidding-demo-work\\04-tools\\blender\\Blender\\blender.exe",
+                        "versionRaw":  "Blender 5.1.2\r\n\tbuild date: 2026-05-19\r\n\tbuild time: 01:37:34\r\n\tbuild commit date: 2026-05-18\r\n\tbuild commit time: 13:43\r\n\tbuild hash: ec6e62d40fa9\r\n\tbuild branch: blender-v5.1-release\r\n\tbuild platform: Windows\r\n\tbuild type: Release\r\n\tbuild c flags:  -Wall -Werror=implicit-function-declaration -Werror=return-type -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wstrict-prototypes -Wmissing-prototypes -Wunused-parameter -Wundef -Wundef-prefix -Werror=unguarded-availability-new /W3 -Wno-c++98-compat -Wno-old-style-cast -Wno-unsafe-buffer-usage -Wno-missing-prototypes -Wno-sign-conversion -Wno-missing-field-initializers -Wno-extra-semi -Wno-language-extension-token -Wno-implicit-float-conversion -Wno-c++98-compat-pedantic -Wno-implicit-int-float-conversion -Wno-double-promotion -Wno-pre-c++17-compat -Wno-shorten-64-to-32 -Wno-c++98-compat-local-type-template-args -Wno-reserved-identifier -Wno-cast-align -Wno-documentation -Wno-disabled-macro-expansion -Wno-extra-semi-stmt -Wno-zero-as-null-pointer-constant -Wno-float-conversion -Wno-reserved-macro-identifier -Wno-cast-function-type-strict -Wno-float-equal -Wno-implicit-int-conversion -Wno-shadow -Wno-shadow-field-in-constructor -Wno-cast-qual -Wno-pre-c++14-compat -Wno-global-constructors -Wno-switch-enum -Wno-exit-time-destructors -Wno-ctad-maybe-unsupported -Wno-undefined-func-template -Wno-c++98-compat-extra-semi -Wno-cast-function-type -Wno-nullability-extension -Wno-shadow-field -Wno-conditional-uninitialized -Wno-unused-parameter -Wno-suggest-destructor-override -Wno-shadow-uncaptured-local -Wno-unused-macros -Wno-covered-switch-default -Wno-signed-enum-bitfield -Wno-declaration-after-statement -Wno-implicit-fallthrough -Wno-non-virtual-dtor -Wno-nested-anon-types -Wno-gnu-zero-variadic-macro-arguments -Wno-unreachable-code-break -Wno-inconsistent-missing-destructor-override -Wno-format-pedantic -Wno-nonportable-system-include-path -Wno-undef -Wno-ignored-qualifiers -Wno-used-but-marked-unused -Wno-header-hygiene -Wno-char-subscripts -Wno-unreachable-code-return -Wno-unused-template -Wno-gnu-anonymous-struct -Wno-deprecated-copy-with-user-provided-dtor -Wno-inconsistent-missing-override -Wno-unreachable-code -Wno-deprecated-dynamic-exception-spec -Wno-bad-function-cast -Wno-microsoft-enum-value -Wno-deprecated-copy-with-user-provided-copy -Wno-zero-length-array -Wno-unused-function -Wno-pedantic -Wno-deprecated-copy-with-dtor -Wno-documentation-unknown-command -Wno-undefined-reinterpret-cast -Wno-format-nonliteral -Wno-comma -Wno-documentation-deprecated-sync -Wno-shift-sign-overflow -Wno-pre-c++17-compat-pedantic -Wno-c++98-compat-unnamed-type-template-args -Wno-sign-compare -Wno-format -Wno-c++98-compat-bind-to-temporary-copy -Wno-enum-enum-conversion -Wno-anon-enum-enum-conversion -Wno-range-loop-bind-reference -Wno-enum-float-conversion -Wno-keyword-macro -Wno-deprecated-copy -Wno-unused-member-function -Wno-missing-noreturn -Wno-missing-variable-declarations -Wno-documentation-html -Wno-gnu-redeclared-enum -Wno-deprecated-declarations -Wno-overloaded-virtual -Wno-c++98-c++11-compat-binary-literal -Wno-deprecated-redundant-constexpr-static-def -Wno-missing-braces -Wno-c99-extensions -Wno-strict-prototypes -Wno-unreachable-code-loop-increment -Wno-gnu-case-range -Wno-duplicate-enum -Wno-null-pointer-subtraction -Wno-deprecated-literal-operator -Wno-newline-eof -Wno-microsoft-cast -Wno-date-time -Wno-delete-non-abstract-non-virtual-dtor -Wno-unused-private-field -Wno-flexible-array-extensions -Wno-string-conversion -Wno-final-dtor-non-final-class -Wno-microsoft-unqualified-friend -Wno-invalid-noreturn -Wno-invalid-utf8 -Wno-four-char-constants -Wno-parentheses -Wno-pessimizing-move -Wno-deprecated-non-prototype -Wno-bitfield-enum-conversion -Wno-unused-lambda-capture -Wno-shadow-field-in-constructor-modified -Wno-switch-default -Wno-nan-infinity-disabled -Wno-pre-c11-compat /DWIN32 /D_WINDOWS  /MP /nologo /J /Gy /Gd /showFilenames -Wno-unused-command-line-argument -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing /clang:-ffp-contract=off -march=x86-64-v2 \r\n\tbuild c++ flags:  -Wall -Wno-tautological-compare -Wno-unknown-pragmas -Wno-char-subscripts -Wno-overloaded-virtual -Wno-sign-compare -Wno-invalid-offsetof -Wno-suggest-override -Wundef -Wundef-prefix -Wunused-parameter -Wmismatched-tags -Werror=unguarded-availability-new /W3 -Wno-c++98-compat -Wno-old-style-cast -Wno-unsafe-buffer-usage -Wno-missing-prototypes -Wno-sign-conversion -Wno-missing-field-initializers -Wno-extra-semi -Wno-language-extension-token -Wno-implicit-float-conversion -Wno-c++98-compat-pedantic -Wno-implicit-int-float-conversion -Wno-double-promotion -Wno-pre-c++17-compat -Wno-shorten-64-to-32 -Wno-c++98-compat-local-type-template-args -Wno-reserved-identifier -Wno-cast-align -Wno-documentation -Wno-disabled-macro-expansion -Wno-extra-semi-stmt -Wno-zero-as-null-pointer-constant -Wno-float-conversion -Wno-reserved-macro-identifier -Wno-cast-function-type-strict -Wno-float-equal -Wno-implicit-int-conversion -Wno-shadow -Wno-shadow-field-in-constructor -Wno-cast-qual -Wno-pre-c++14-compat -Wno-global-constructors -Wno-switch-enum -Wno-exit-time-destructors -Wno-ctad-maybe-unsupported -Wno-undefined-func-template -Wno-c++98-compat-extra-semi -Wno-cast-function-type -Wno-nullability-extension -Wno-shadow-field -Wno-conditional-uninitialized -Wno-unused-parameter -Wno-suggest-destructor-override -Wno-shadow-uncaptured-local -Wno-unused-macros -Wno-covered-switch-default -Wno-signed-enum-bitfield -Wno-declaration-after-statement -Wno-implicit-fallthrough -Wno-non-virtual-dtor -Wno-nested-anon-types -Wno-gnu-zero-variadic-macro-arguments -Wno-unreachable-code-break -Wno-inconsistent-missing-destructor-override -Wno-format-pedantic -Wno-nonportable-system-include-path -Wno-undef -Wno-ignored-qualifiers -Wno-used-but-marked-unused -Wno-header-hygiene -Wno-char-subscripts -Wno-unreachable-code-return -Wno-unused-template -Wno-gnu-anonymous-struct -Wno-deprecated-copy-with-user-provided-dtor -Wno-inconsistent-missing-override -Wno-unreachable-code -Wno-deprecated-dynamic-exception-spec -Wno-bad-function-cast -Wno-microsoft-enum-value -Wno-deprecated-copy-with-user-provided-copy -Wno-zero-length-array -Wno-unused-function -Wno-pedantic -Wno-deprecated-copy-with-dtor -Wno-documentation-unknown-command -Wno-undefined-reinterpret-cast -Wno-format-nonliteral -Wno-comma -Wno-documentation-deprecated-sync -Wno-shift-sign-overflow -Wno-pre-c++17-compat-pedantic -Wno-c++98-compat-unnamed-type-template-args -Wno-sign-compare -Wno-format -Wno-c++98-compat-bind-to-temporary-copy -Wno-enum-enum-conversion -Wno-anon-enum-enum-conversion -Wno-range-loop-bind-reference -Wno-enum-float-conversion -Wno-keyword-macro -Wno-deprecated-copy -Wno-unused-member-function -Wno-missing-noreturn -Wno-missing-variable-declarations -Wno-documentation-html -Wno-gnu-redeclared-enum -Wno-deprecated-declarations -Wno-overloaded-virtual -Wno-c++98-c++11-compat-binary-literal -Wno-deprecated-redundant-constexpr-static-def -Wno-missing-braces -Wno-c99-extensions -Wno-strict-prototypes -Wno-unreachable-code-loop-increment -Wno-gnu-case-range -Wno-duplicate-enum -Wno-null-pointer-subtraction -Wno-deprecated-literal-operator -Wno-newline-eof -Wno-microsoft-cast -Wno-date-time -Wno-delete-non-abstract-non-virtual-dtor -Wno-unused-private-field -Wno-flexible-array-extensions -Wno-string-conversion -Wno-final-dtor-non-final-class -Wno-microsoft-unqualified-friend -Wno-invalid-noreturn -Wno-invalid-utf8 -Wno-four-char-constants -Wno-parentheses -Wno-pessimizing-move -Wno-deprecated-non-prototype -Wno-bitfield-enum-conversion -Wno-unused-lambda-capture -Wno-shadow-field-in-constructor-modified -Wno-switch-default -Wno-nan-infinity-disabled -Wno-pre-c11-compat /DWIN32 /D_WINDOWS   /EHsc  /Gy /MP /nologo /J /Gd /showFilenames /EHsc -Wno-unused-command-line-argument -Wno-microsoft-enum-forward-reference /clang:-funsigned-char /clang:-fno-strict-aliasing /clang:-ffp-contract=off -march=x86-64-v2 \r\n\tbuild link flags: /MACHINE:X64  /SUBSYSTEM:CONSOLE /STACK:2097152 /ignore:4049 /ignore:4217 /ignore:4221\r\n\tbuild system: CMake"
+                    },
+                    {
+                        "version":  "4.3.0",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "glTF-Transform",
+                        "status":  "PASSED",
+                        "exitCode":  0,
+                        "configPath":  "D:\\bidding-demo-work\\04-tools\\npm-global\\gltf-transform.cmd",
+                        "versionRaw":  "4.3.0"
+                    },
+                    {
+                        "version":  "Path check only, not executed",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "QCAD",
+                        "status":  "PASSED",
+                        "exitCode":  null,
+                        "configPath":  "D:\\bidding-demo-work\\04-tools\\qcad\\qcad-3.32.9-trial-win64-qt6\\qcad.exe",
+                        "versionRaw":  ""
+                    },
+                    {
+                        "version":  "Path check only, not executed",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "LibreCAD",
+                        "status":  "PASSED",
+                        "exitCode":  null,
+                        "configPath":  "D:\\bidding-demo-work\\04-tools\\librecad\\LibreCAD.exe",
+                        "versionRaw":  ""
+                    },
+                    {
+                        "version":  "Path check only, not executed",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "Verge3D Directory",
+                        "status":  "PASSED",
+                        "exitCode":  null,
+                        "configPath":  "D:\\bidding-demo-work\\04-tools\\verge3d\\Verge3D_for_Blender",
+                        "versionRaw":  ""
+                    },
+                    {
+                        "version":  "Path check only, not executed",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "Verge3D Addon Directory",
+                        "status":  "PASSED",
+                        "exitCode":  null,
+                        "configPath":  "D:\\bidding-demo-work\\04-tools\\verge3d\\Verge3D_for_Blender\\addons\\verge3d",
+                        "versionRaw":  ""
+                    },
+                    {
+                        "version":  "Path check only, not executed",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "WireGuard GUI",
+                        "status":  "PASSED",
+                        "exitCode":  null,
+                        "configPath":  "C:\\Program Files\\WireGuard\\wireguard.exe",
+                        "versionRaw":  ""
+                    },
+                    {
+                        "version":  "wireguard-tools v1.0.20260223 - https://git.zx2c4.com/wireguard-tools/",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "wg CLI (wireguard-tools)",
+                        "status":  "PASSED",
+                        "exitCode":  0,
+                        "configPath":  "C:\\Program Files\\WireGuard\\wg.exe",
+                        "versionRaw":  "wireguard-tools v1.0.20260223 - https://git.zx2c4.com/wireguard-tools/"
+                    },
+                    {
+                        "version":  "v26.1.0",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "Node.js",
+                        "status":  "PASSED",
+                        "exitCode":  0,
+                        "configPath":  "C:\\Program Files\\nodejs\\node.exe",
+                        "versionRaw":  "v26.1.0"
+                    },
+                    {
+                        "version":  "11.13.0",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "npm",
+                        "status":  "PASSED",
+                        "exitCode":  0,
+                        "configPath":  "C:\\Program Files\\nodejs\\npm.cmd",
+                        "versionRaw":  "11.13.0"
+                    },
+                    {
+                        "version":  "",
+                        "executable":  false,
+                        "exists":  false,
+                        "error":  "Not installed (optional for demo)",
+                        "name":  "netclient",
+                        "status":  "WARNING",
+                        "exitCode":  null,
+                        "configPath":  "netclient (not found in PATH)",
+                        "versionRaw":  ""
+                    },
+                    {
+                        "version":  "disabled (netmaker.enabled=false)",
+                        "executable":  true,
+                        "exists":  true,
+                        "error":  "",
+                        "name":  "Netmaker API",
+                        "status":  "PASSED",
+                        "exitCode":  null,
+                        "configPath":  "D:\\bidding-demo-work\\01-platform-source\\scripts\\..\\config\\network-demo.json",
+                        "versionRaw":  ""
+                    }
+                ]
+}
