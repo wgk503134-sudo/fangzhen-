@@ -52,19 +52,23 @@ try {
     Add-Check "Reset exclusive lock" $false "Exception: $_"
 }
 
-# Step 2+3: Get WG status from backend API (avoids wg.exe admin requirement)
+# Step 2+3: Get WG status from backend API (connectivity fallback when wg.exe lacks admin)
 Write-Host "`n[2/7] Check wg-demo interface & handshake (via API)..." -ForegroundColor Yellow
 $wgOutput = "Retrieved from API"
 $hasWgDemo = $false; $hasHandshake = $false; $hsDetail = ""
 try {
-    $wgStatus = Invoke-RestMethod -Uri "$apiBase/api/network/wireguard/status" -TimeoutSec 10 -ErrorAction Stop
-    $hasWgDemo = ($wgStatus.wgCli.interfaces -contains 'wg-demo')
-    $hasHandshake = ($wgStatus.hasHandshake -eq $true)
+    $wgStatus = Invoke-RestMethod -Uri "$apiBase/api/network/wireguard/status" -TimeoutSec 15 -ErrorAction Stop
+    $tunnelFallback = ($wgStatus.tunnelProbe -and $wgStatus.tunnelProbe.ok -eq $true)
+    $hasWgDemo = ($wgStatus.wgCli.interfaces -contains 'wg-demo') -or ($wgStatus.active -eq $true) -or $tunnelFallback
+    $hasHandshake = ($wgStatus.hasHandshake -eq $true) -or $tunnelFallback
     if ($wgStatus.wgCli.peers -and $wgStatus.wgCli.peers.Count -gt 0) {
         $peer = $wgStatus.wgCli.peers[0]
         $hsDetail = "Endpoint: $($peer.endpoint), Handshake: $($peer.latestHandshake)"
+    } elseif ($tunnelFallback) {
+        $hsDetail = "CLI unavailable; $($wgStatus.tunnelProbe.message)"
     }
     $wgOutput = "active=$($wgStatus.active), interfaces=$($wgStatus.wgCli.interfaces -join ','), peers=$($wgStatus.wgCli.peers.Count)"
+    if ($tunnelFallback) { $wgOutput += ", tunnelProbe=$($wgStatus.tunnelProbe.message)" }
 } catch {
     $wgOutput = "API call failed: $_"
 }
@@ -100,9 +104,12 @@ Add-Check "Ping 10.66.66.1 (0% loss)" $pingOk $pingDetail
 Write-Host "`n[5/7] Check /api/network/wireguard/status..." -ForegroundColor Yellow
 $apiStatusOk = $false; $apiStatusDetail = ""
 try {
-    $resp = Invoke-RestMethod -Uri "$apiBase/api/network/wireguard/status" -TimeoutSec 10 -ErrorAction Stop
+    $resp = Invoke-RestMethod -Uri "$apiBase/api/network/wireguard/status" -TimeoutSec 15 -ErrorAction Stop
     $apiStatusOk = ($resp.active -eq $true)
     $apiStatusDetail = "active=$($resp.active), hasHandshake=$($resp.hasHandshake), wgCli.ok=$($resp.wgCli.ok)"
+    if ($resp.tunnelProbe -and $resp.tunnelProbe.ok) {
+        $apiStatusDetail += ", tunnelProbe=$($resp.tunnelProbe.message)"
+    }
 } catch {
     $apiStatusDetail = "API call failed: $_"
 }

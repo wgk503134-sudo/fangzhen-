@@ -1,0 +1,2609 @@
+{
+  "startedAt": "2026-06-16T04:01:43.545Z",
+  "deploymentMode": "wireguard-only-single-ecs",
+  "serverPublicIp": "42.193.171.9",
+  "serverWireguardIp": "10.66.66.1",
+  "windowsWireguardIp": "10.66.66.2",
+  "interfaceName": "wg-demo",
+  "testResults": [
+    {
+      "step": 1,
+      "name": "WireGuard 状态检测",
+      "passed": false,
+      "active": false,
+      "handshake": false
+    },
+    {
+      "step": 2,
+      "name": "6 组全连通测试",
+      "passed": true,
+      "okCount": 18,
+      "totalCount": 18,
+      "groupResults": [
+        {
+          "groupId": "group-1",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:18081/status",
+              "port": 18081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 118,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 37,\n  \"timestamp\": \"2026-06-16T04:01:43.785Z\",\n  \"stream\": \"ok\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:18082/status",
+              "port": 18082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 117,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"seq\": 37,\n  \"timestamp\": \"2026-06-16T04:01:43.903Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 52\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:18083/status",
+              "port": 18083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 113,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"seq\": 14,\n  \"timestamp\": \"2026-06-16T04:01:44.016Z\",\n  \"uptime\": 3600\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-2",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:19081/status",
+              "port": 19081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 117,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:44.129Z\",\n  \"stream\": \"ok\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:19082/status",
+              "port": 19082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 123,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:44.253Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 52\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:19083/status",
+              "port": 19083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 118,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"seq\": 5,\n  \"timestamp\": \"2026-06-16T04:01:44.373Z\",\n  \"uptime\": 3600\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-3",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:20081/status",
+              "port": 20081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 116,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:44.491Z\",\n  \"stream\": \"ok\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:20082/status",
+              "port": 20082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 120,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:44.608Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 52\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:20083/status",
+              "port": 20083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 114,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"seq\": 5,\n  \"timestamp\": \"2026-06-16T04:01:44.724Z\",\n  \"uptime\": 3600\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-4",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:21081/status",
+              "port": 21081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 113,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:44.837Z\",\n  \"stream\": \"ok\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:21082/status",
+              "port": 21082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 120,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:44.951Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 52\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:21083/status",
+              "port": 21083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 122,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"seq\": 5,\n  \"timestamp\": \"2026-06-16T04:01:45.074Z\",\n  \"uptime\": 3600\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-5",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:22081/status",
+              "port": 22081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 121,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:45.201Z\",\n  \"stream\": \"ok\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:22082/status",
+              "port": 22082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 120,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:45.321Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 52\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:22083/status",
+              "port": 22083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 114,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"seq\": 5,\n  \"timestamp\": \"2026-06-16T04:01:45.434Z\",\n  \"uptime\": 3600\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        },
+        {
+          "groupId": "group-6",
+          "allOk": true,
+          "results": [
+            {
+              "url": "http://10.66.66.1:23081/status",
+              "port": 23081,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 179,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:45.614Z\",\n  \"stream\": \"ok\"\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:23082/status",
+              "port": 23082,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 133,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"status\": \"online\",\n  \"seq\": 35,\n  \"timestamp\": \"2026-06-16T04:01:45.747Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 52\n}",
+              "message": "HTTP 200"
+            },
+            {
+              "url": "http://10.66.66.1:23083/status",
+              "port": 23083,
+              "success": true,
+              "statusCode": 200,
+              "latencyMs": 113,
+              "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"controller\",\n  \"status\": \"online\",\n  \"seq\": 5,\n  \"timestamp\": \"2026-06-16T04:01:45.860Z\",\n  \"uptime\": 3600\n}",
+              "message": "HTTP 200"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "name": "传输测试",
+      "passed": true,
+      "okCount": 90,
+      "totalCount": 90,
+      "successRate": 100
+    },
+    {
+      "step": 4,
+      "name": "控制指令测试",
+      "passed": true,
+      "ctrlResults": [
+        {
+          "command": "query_status",
+          "url": "http://10.66.66.1:18083/control?cmd=query_status",
+          "port": 18083,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 122,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"controller\",\n  \"command\": \"query_status\",\n  \"executed\": true,\n  \"status\": \"online\",\n  \"cpu\": \"12%\",\n  \"mem\": \"45%\",\n  \"seq\": 20,\n  \"timestamp\": ",
+          "message": "HTTP 200"
+        },
+        {
+          "command": "start_camera",
+          "url": "http://10.66.66.1:18083/control?cmd=start_camera",
+          "port": 18083,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 120,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"controller\",\n  \"command\": \"start_camera\",\n  \"executed\": true,\n  \"status\": \"online\",\n  \"cpu\": \"12%\",\n  \"mem\": \"45%\",\n  \"seq\": 21,\n  \"timestamp\": ",
+          "message": "HTTP 200"
+        },
+        {
+          "command": "stop_camera",
+          "url": "http://10.66.66.1:18083/control?cmd=stop_camera",
+          "port": 18083,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 64,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"controller\",\n  \"command\": \"stop_camera\",\n  \"executed\": true,\n  \"status\": \"online\",\n  \"cpu\": \"12%\",\n  \"mem\": \"45%\",\n  \"seq\": 22,\n  \"timestamp\": \"",
+          "message": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "name": "公网业务数据不可获取",
+      "passed": true,
+      "exposedPorts": 0,
+      "message": "公网直连无法获取设备业务数据"
+    },
+    {
+      "step": 6,
+      "name": "独占锁演示",
+      "passed": false,
+      "lockResults": [
+        {
+          "action": "reset",
+          "ok": true
+        },
+        {
+          "action": "userA-lock"
+        },
+        {
+          "action": "userB-conflict",
+          "ok": true
+        },
+        {
+          "action": "userA-unlock",
+          "ok": true
+        },
+        {
+          "action": "final-no-residual",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "name": "6组逻辑隔离测试",
+      "passed": true,
+      "success": true,
+      "result": "PASS",
+      "mode": "platform-acl-logical-isolation",
+      "tests": [
+        {
+          "sourceUser": "userA",
+          "sourceGroup": "group-1",
+          "targetGroup": "group-1",
+          "expected": "allow",
+          "actual": "allow",
+          "passed": true
+        },
+        {
+          "sourceUser": "userD",
+          "sourceGroup": "group-4",
+          "targetGroup": "group-4",
+          "expected": "allow",
+          "actual": "allow",
+          "passed": true
+        },
+        {
+          "sourceUser": "userA",
+          "sourceGroup": "group-1",
+          "targetGroup": "group-2",
+          "expected": "block",
+          "actual": "block",
+          "passed": true,
+          "blockedReason": "cross-group access denied by ACL"
+        },
+        {
+          "sourceUser": "userA",
+          "sourceGroup": "group-1",
+          "targetGroup": "group-5",
+          "expected": "block",
+          "actual": "block",
+          "passed": true,
+          "blockedReason": "cross-group access denied by ACL"
+        },
+        {
+          "sourceUser": "userB",
+          "sourceGroup": "group-2",
+          "targetGroup": "group-4",
+          "expected": "block",
+          "actual": "block",
+          "passed": true,
+          "blockedReason": "cross-group access denied by ACL"
+        },
+        {
+          "sourceUser": "userB",
+          "sourceGroup": "group-2",
+          "targetGroup": "group-6",
+          "expected": "block",
+          "actual": "block",
+          "passed": true,
+          "blockedReason": "cross-group access denied by ACL"
+        },
+        {
+          "sourceUser": "userC",
+          "sourceGroup": "group-3",
+          "targetGroup": "group-1",
+          "expected": "block",
+          "actual": "block",
+          "passed": true,
+          "blockedReason": "cross-group access denied by ACL"
+        },
+        {
+          "sourceUser": "userF",
+          "sourceGroup": "group-6",
+          "targetGroup": "group-3",
+          "expected": "block",
+          "actual": "block",
+          "passed": true,
+          "blockedReason": "cross-group access denied by ACL"
+        }
+      ],
+      "allowedCount": 2,
+      "blockedCount": 6,
+      "totalTests": 8,
+      "configPath": "D:\\bidding-demo-work\\01-platform-source\\config\\network-isolation-rules.json",
+      "note": "本演示采用平台 ACL 访问控制规则模拟 6 组逻辑隔离。跨组访问由后端 ACL 拦截。"
+    },
+    {
+      "step": 8,
+      "name": "视频流传输测试",
+      "passed": true,
+      "success": true,
+      "result": "PASS",
+      "totalFrames": 60,
+      "successFrames": 60,
+      "successRate": 100,
+      "evidence": "60/60 frames transmitted via WG tunnel",
+      "note": "视频流和设备数据为模拟数据，用于组网专项场景演示。",
+      "results": [
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:15.532Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-43\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:15.648Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-44\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 56,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:15.705Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-45\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:15.762Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-46\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 61,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:15.822Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-47\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:15.880Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-48\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:15.941Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-49\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 74,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:16.012Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-50\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 67,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 51,\n  \"timestamp\": \"2026-06-16T04:02:16.080Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-51\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:18081/video-frame",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 62,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:16.144Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-1-camera-52\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "frameIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:16.204Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-41\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:16.320Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-42\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:16.378Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-43\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 61,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:16.439Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-44\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 56,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:16.497Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-45\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:16.553Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-46\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:16.612Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-47\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:16.673Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-48\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:16.730Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-49\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:19081/video-frame",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:16.789Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-2-camera-50\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "frameIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 62,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:16.854Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-41\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:16.968Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-42\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 62,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:17.026Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-43\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:17.088Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-44\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:17.146Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-45\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 56,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:17.204Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-46\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:17.261Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-47\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 64,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:17.322Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-48\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:17.385Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-49\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:20081/video-frame",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:17.442Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-3-camera-50\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "frameIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:17.499Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-41\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 158,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:17.615Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-42\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 93,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:17.715Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-43\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:17.808Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-44\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:17.867Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-45\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:17.924Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-46\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 72,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:17.999Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-47\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 62,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:18.056Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-48\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:18.118Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-49\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:21081/video-frame",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 62,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:18.180Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-4-camera-50\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "frameIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 157,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:18.337Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-41\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 117,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:18.454Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-42\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 61,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:18.516Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-43\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:18.573Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-44\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 61,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:18.630Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-45\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:18.691Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-46\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 74,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:18.761Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-47\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:18.822Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-48\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:18.881Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-49\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:22081/video-frame",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:18.943Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-5-camera-50\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "frameIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 113,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:19.056Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-41\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 118,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:19.172Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-42\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:19.232Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-43\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:19.290Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-44\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 61,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:19.348Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-45\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:19.408Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-46\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 65,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:19.475Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-47\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:19.533Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-48\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:19.589Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-49\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:23081/video-frame",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"kind\": \"video-frame\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:19.650Z\",\n  \"stream\": \"ok\",\n  \"frameId\": \"group-6-camera-50\",\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "frameIndex": 10
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "name": "设备采集数据传输测试",
+      "passed": true,
+      "success": true,
+      "result": "PASS",
+      "totalSamples": 60,
+      "successSamples": 60,
+      "successRate": 100,
+      "results": [
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:19.770Z\",\n  \"temperature\": 27.1,\n  \"humidity\": 60.9,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:19.885Z\",\n  \"temperature\": 26.2,\n  \"humidity\": 62.5,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:19.944Z\",\n  \"temperature\": 29.9,\n  \"humidity\": 53.5,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:20.001Z\",\n  \"temperature\": 25.1,\n  \"humidity\": 56.3,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:20.058Z\",\n  \"temperature\": 28.1,\n  \"humidity\": 57.1,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:20.115Z\",\n  \"temperature\": 28.9,\n  \"humidity\": 62,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:20.174Z\",\n  \"temperature\": 29.7,\n  \"humidity\": 61.6,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 69,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:20.244Z\",\n  \"temperature\": 26.3,\n  \"humidity\": 53.5,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 51,\n  \"timestamp\": \"2026-06-16T04:02:20.302Z\",\n  \"temperature\": 26.6,\n  \"humidity\": 50.3,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:18082/sensor-data",
+          "port": 18082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:20.359Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 52.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-1",
+          "sampleIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 117,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:20.475Z\",\n  \"temperature\": 24.9,\n  \"humidity\": 50.9,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 121,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:20.599Z\",\n  \"temperature\": 24.1,\n  \"humidity\": 58,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:20.656Z\",\n  \"temperature\": 25.6,\n  \"humidity\": 47.2,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:20.715Z\",\n  \"temperature\": 25,\n  \"humidity\": 48.9,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:20.772Z\",\n  \"temperature\": 24.7,\n  \"humidity\": 52.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:20.831Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 53.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:20.890Z\",\n  \"temperature\": 24.1,\n  \"humidity\": 47.1,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:20.947Z\",\n  \"temperature\": 26,\n  \"humidity\": 55,\n  \"value\": {\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 63,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:21.011Z\",\n  \"temperature\": 29.4,\n  \"humidity\": 45.6,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:19082/sensor-data",
+          "port": 19082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:21.068Z\",\n  \"temperature\": 29.9,\n  \"humidity\": 54.8,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-2",
+          "sampleIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 115,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:21.185Z\",\n  \"temperature\": 27,\n  \"humidity\": 58.1,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 118,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:21.301Z\",\n  \"temperature\": 27.1,\n  \"humidity\": 54.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 62,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:21.365Z\",\n  \"temperature\": 26,\n  \"humidity\": 52,\n  \"value\": {\n  ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 56,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:21.422Z\",\n  \"temperature\": 25.5,\n  \"humidity\": 61.1,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:21.479Z\",\n  \"temperature\": 27.3,\n  \"humidity\": 61.9,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:21.537Z\",\n  \"temperature\": 24.4,\n  \"humidity\": 52,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:21.594Z\",\n  \"temperature\": 27.7,\n  \"humidity\": 63.3,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:21.653Z\",\n  \"temperature\": 24.7,\n  \"humidity\": 48.7,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 56,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:21.709Z\",\n  \"temperature\": 29.5,\n  \"humidity\": 45.2,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:20082/sensor-data",
+          "port": 20082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:21.768Z\",\n  \"temperature\": 26,\n  \"humidity\": 56.6,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-3",
+          "sampleIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:21.884Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 57.2,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:21.997Z\",\n  \"temperature\": 29.2,\n  \"humidity\": 50.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 56,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:22.054Z\",\n  \"temperature\": 29.8,\n  \"humidity\": 63.8,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:22.112Z\",\n  \"temperature\": 25.6,\n  \"humidity\": 45,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 56,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:22.168Z\",\n  \"temperature\": 27.6,\n  \"humidity\": 47.2,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:22.226Z\",\n  \"temperature\": 24.4,\n  \"humidity\": 57.6,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 62,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:22.289Z\",\n  \"temperature\": 29.4,\n  \"humidity\": 54,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:22.348Z\",\n  \"temperature\": 27.3,\n  \"humidity\": 51,\n  \"value\": {\n",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:22.406Z\",\n  \"temperature\": 26.2,\n  \"humidity\": 59.2,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:21082/sensor-data",
+          "port": 21082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 58,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:22.464Z\",\n  \"temperature\": 29.6,\n  \"humidity\": 60.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-4",
+          "sampleIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 132,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:22.596Z\",\n  \"temperature\": 26.5,\n  \"humidity\": 57.6,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 127,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:22.722Z\",\n  \"temperature\": 25.1,\n  \"humidity\": 55.8,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 57,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:22.780Z\",\n  \"temperature\": 29.7,\n  \"humidity\": 55.5,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:22.837Z\",\n  \"temperature\": 27.5,\n  \"humidity\": 58.6,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 63,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:22.903Z\",\n  \"temperature\": 29.2,\n  \"humidity\": 51.1,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 65,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:22.960Z\",\n  \"temperature\": 27.7,\n  \"humidity\": 60.7,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:23.025Z\",\n  \"temperature\": 26.1,\n  \"humidity\": 64.1,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 61,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:23.086Z\",\n  \"temperature\": 26.8,\n  \"humidity\": 55.6,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 61,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:23.148Z\",\n  \"temperature\": 24.8,\n  \"humidity\": 46.2,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:22082/sensor-data",
+          "port": 22082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 62,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:23.209Z\",\n  \"temperature\": 28.4,\n  \"humidity\": 53.5,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-5",
+          "sampleIndex": 10
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 126,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 41,\n  \"timestamp\": \"2026-06-16T04:02:23.327Z\",\n  \"temperature\": 28.7,\n  \"humidity\": 57.3,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 1
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 121,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 42,\n  \"timestamp\": \"2026-06-16T04:02:23.458Z\",\n  \"temperature\": 29.3,\n  \"humidity\": 51.6,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 2
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 64,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 43,\n  \"timestamp\": \"2026-06-16T04:02:23.522Z\",\n  \"temperature\": 25.9,\n  \"humidity\": 47.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 3
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 65,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 44,\n  \"timestamp\": \"2026-06-16T04:02:23.580Z\",\n  \"temperature\": 29.6,\n  \"humidity\": 60.9,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 4
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 60,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 45,\n  \"timestamp\": \"2026-06-16T04:02:23.646Z\",\n  \"temperature\": 27.2,\n  \"humidity\": 47.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 5
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 46,\n  \"timestamp\": \"2026-06-16T04:02:23.704Z\",\n  \"temperature\": 29.5,\n  \"humidity\": 48.4,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 6
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 80,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 47,\n  \"timestamp\": \"2026-06-16T04:02:23.786Z\",\n  \"temperature\": 26.2,\n  \"humidity\": 52.1,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 7
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 59,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 48,\n  \"timestamp\": \"2026-06-16T04:02:23.845Z\",\n  \"temperature\": 25.4,\n  \"humidity\": 55.2,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 8
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 75,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 49,\n  \"timestamp\": \"2026-06-16T04:02:23.917Z\",\n  \"temperature\": 26.4,\n  \"humidity\": 55.5,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 9
+        },
+        {
+          "url": "http://10.66.66.1:23082/sensor-data",
+          "port": 23082,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 61,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"sensor\",\n  \"kind\": \"sensor-data\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:23.980Z\",\n  \"temperature\": 24.9,\n  \"humidity\": 47.8,\n  \"value\": ",
+          "message": "HTTP 200",
+          "groupId": "group-6",
+          "sampleIndex": 10
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "name": "稳定性测试 (快速1min)",
+      "passed": true,
+      "success": true,
+      "result": "PASS",
+      "totalRequests": 72,
+      "successRequests": 72,
+      "failedRequests": 0,
+      "lossRate": 0,
+      "avgLatency": 126,
+      "maxLatency": 238,
+      "durationSeconds": 60,
+      "intervalSeconds": 5,
+      "iterations": 12,
+      "evidence": "72/72 success, loss=0%, avg=126ms, max=238ms",
+      "results": [
+        {
+          "iteration": 1,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:24.102Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 1,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 122,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:24.224Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 1,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 130,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:24.341Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 1,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:24.468Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 1,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 128,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:24.586Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 1,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:24.710Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 2,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 148,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:29.855Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 2,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 124,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:29.987Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 2,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 127,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:30.100Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 2,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 126,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:30.240Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 2,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 150,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:30.389Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 2,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 152,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:30.542Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 3,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 115,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:35.665Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 3,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 142,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:35.805Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 3,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 129,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:35.932Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 3,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 123,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:36.056Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 3,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 126,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:36.185Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 3,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 144,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:36.329Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 4,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 136,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:41.466Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 4,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 128,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:41.594Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 4,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 123,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:41.717Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 4,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 139,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:41.855Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 4,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 115,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:41.971Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 4,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 121,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:42.088Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 5,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 119,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:47.214Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 5,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:47.328Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 5,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:47.442Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 5,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 141,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:47.578Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 5,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:47.699Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 5,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 113,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:47.812Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 6,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 126,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:52.941Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 6,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 122,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:53.059Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 6,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:53.180Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 6,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:53.295Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 6,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 120,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:53.416Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 6,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 146,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:53.559Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 7,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 113,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:02:58.684Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 7,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 119,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:58.800Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 7,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:58.916Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 7,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 115,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:59.031Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 7,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 123,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:59.150Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 7,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 117,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:02:59.272Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 8,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 117,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:03:04.401Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 8,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:04.518Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 8,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 120,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:04.634Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 8,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 165,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:04.803Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 8,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 118,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:04.917Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 8,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 125,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:05.044Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 9,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 125,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:03:10.168Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 9,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 131,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:10.287Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 9,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:10.417Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 9,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 117,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:10.535Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 9,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:10.649Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 9,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 132,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:10.780Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 10,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 116,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:03:15.898Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 10,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 122,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:16.020Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 10,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 114,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:16.134Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 10,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 115,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:16.249Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 10,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 154,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:16.370Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 10,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 117,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:16.518Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 11,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 128,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:03:21.652Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 11,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 118,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:21.771Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 11,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 118,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:21.888Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 11,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 125,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:22.014Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 11,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 130,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:22.145Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 11,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 118,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:22.260Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 12,
+          "groupId": "group-1",
+          "url": "http://10.66.66.1:18081/status",
+          "port": 18081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 117,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-1\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 52,\n  \"timestamp\": \"2026-06-16T04:03:27.388Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 12,
+          "groupId": "group-2",
+          "url": "http://10.66.66.1:19081/status",
+          "port": 19081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 135,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-2\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:27.524Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 12,
+          "groupId": "group-3",
+          "url": "http://10.66.66.1:20081/status",
+          "port": 20081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 113,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-3\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:27.638Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 12,
+          "groupId": "group-4",
+          "url": "http://10.66.66.1:21081/status",
+          "port": 21081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 133,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-4\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:27.770Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 12,
+          "groupId": "group-5",
+          "url": "http://10.66.66.1:22081/status",
+          "port": 22081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 238,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-5\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:27.894Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        },
+        {
+          "iteration": 12,
+          "groupId": "group-6",
+          "url": "http://10.66.66.1:23081/status",
+          "port": 23081,
+          "success": true,
+          "statusCode": 200,
+          "latencyMs": 123,
+          "body": "{\n  \"success\": true,\n  \"group\": \"group-6\",\n  \"device\": \"camera\",\n  \"status\": \"online\",\n  \"seq\": 50,\n  \"timestamp\": \"2026-06-16T04:03:28.132Z\",\n  \"stream\": \"ok\"\n}",
+          "message": "HTTP 200"
+        }
+      ],
+      "note": "正式验收可执行5min完整测试"
+    },
+    {
+      "step": 11,
+      "name": "自动断线恢复测试",
+      "passed": false,
+      "success": false,
+      "result": "FAIL",
+      "recoverySeconds": -1,
+      "thresholdSeconds": 30,
+      "steps": [],
+      "error": "Baseline not healthy",
+      "logFile": "D:\\bidding-demo-work\\02-demo-data\\outputs\\logs\\network\\wireguard-auto-recovery.log"
+    },
+    {
+      "step": 12,
+      "name": "加密通信证明",
+      "passed": false,
+      "evidence": "wg check failed"
+    },
+    {
+      "step": 13,
+      "name": "未授权节点无法接入",
+      "passed": false,
+      "success": true,
+      "result": "FAIL",
+      "evidence": "WireGuard 通过服务端 Peer 公钥白名单实现节点准入控制。授权节点可接入，未授权节点无法完成握手。",
+      "authorizedPeers": 0,
+      "secondNodeAuthorized": false,
+      "serverEndpoint": "42.193.171.9:51821",
+      "results": [
+        {
+          "test": "read-authorized-peers",
+          "passed": false,
+          "error": "wg.exe not accessible"
+        },
+        {
+          "test": "second-node-10.66.66.3-check",
+          "passed": true,
+          "authorized": false,
+          "evidence": "10.66.66.3 不在当前白名单（如存在第二节点，需添加 peer 公钥）",
+          "demoNote": "WireGuard 准入控制演示：服务端 Peer 公钥白名单机制。未加入白名单的节点无法完成握手。"
+        },
+        {
+          "test": "authorized-node-access",
+          "passed": true,
+          "evidence": "已授权节点 (10.66.66.2) 可正常访问设备"
+        },
+        {
+          "test": "unauthorized-node-blocked",
+          "passed": true,
+          "evidence": "未在 wg-demo Peer 白名单中的节点（如未授权的第二台机器）无法完成 WireGuard 握手，无法接入组网访问设备",
+          "note": "WireGuard 通过服务端 Peer 公钥白名单实现节点准入控制。未加入白名单的节点无法完成握手，无法接入组网。"
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "name": "虚拟电视墙 4×3 状态检查",
+      "passed": true,
+      "cells": 12
+    }
+  ],
+  "finalConclusion": "FAIL",
+  "finishedAt": "2026-06-16T04:03:32.725Z",
+  "passedTests": 9,
+  "totalTests": 14
+}

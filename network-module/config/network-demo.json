@@ -1,0 +1,70 @@
+{
+  "deploymentMode": "wireguard-only-single-ecs",
+  "publicNode": { "id": "public-relay-01", "name": "ECS Public IP", "host": "42.193.171.9", "type": "ecs", "status": "online" },
+  "netmaker": {
+    "enabled": false,
+    "status": "disabled",
+    "reason": "Netmaker disabled. Current demo uses native WireGuard tunnel."
+  },
+  "wireguard": {
+    "enabled": true,
+    "serverPublicIp": "42.193.171.9",
+    "serverWireguardIp": "10.66.66.1",
+    "windowsWireguardIp": "10.66.66.2",
+    "interfaceName": "wg-demo",
+    "listenPort": 51821
+  },
+  "groups": [
+    { "id": "group-1", "name": "Group 1", "mode": "wireguard-real", "subnet": "10.101.1.0/24",
+      "devices": [
+        { "id": "group1-camera", "name": "Camera Sim", "type": "camera", "statusUrl": "http://10.66.66.1:18081/status" },
+        { "id": "group1-sensor", "name": "Sensor Sim", "type": "sensor", "statusUrl": "http://10.66.66.1:18082/status" },
+        { "id": "group1-controller", "name": "Controller Sim", "type": "controller", "statusUrl": "http://10.66.66.1:18083/status", "controlUrl": "http://10.66.66.1:18083/control" }
+      ]
+    },
+    { "id": "group-2", "name": "Group 2", "mode": "wireguard-real", "subnet": "10.101.2.0/24",
+      "devices": [
+        { "id": "group2-camera", "name": "Camera Sim", "type": "camera", "statusUrl": "http://10.66.66.1:19081/status" },
+        { "id": "group2-sensor", "name": "Sensor Sim", "type": "sensor", "statusUrl": "http://10.66.66.1:19082/status" },
+        { "id": "group2-controller", "name": "Controller Sim", "type": "controller", "statusUrl": "http://10.66.66.1:19083/status", "controlUrl": "http://10.66.66.1:19083/control" }
+      ]
+    },
+    { "id": "group-3", "name": "Group 3", "mode": "wireguard-real", "subnet": "10.101.3.0/24",
+      "devices": [
+        { "id": "group3-camera", "name": "Camera Sim", "type": "camera", "statusUrl": "http://10.66.66.1:20081/status" },
+        { "id": "group3-sensor", "name": "Sensor Sim", "type": "sensor", "statusUrl": "http://10.66.66.1:20082/status" },
+        { "id": "group3-controller", "name": "Controller Sim", "type": "controller", "statusUrl": "http://10.66.66.1:20083/status", "controlUrl": "http://10.66.66.1:20083/control" }
+      ]
+    },
+    { "id": "group-4", "name": "Group 4", "mode": "wireguard-real", "subnet": "10.101.4.0/24",
+      "devices": [
+        { "id": "group4-camera", "name": "Camera Sim", "type": "camera", "statusUrl": "http://10.66.66.1:21081/status" },
+        { "id": "group4-sensor", "name": "Sensor Sim", "type": "sensor", "statusUrl": "http://10.66.66.1:21082/status" },
+        { "id": "group4-controller", "name": "Controller Sim", "type": "controller", "statusUrl": "http://10.66.66.1:21083/status", "controlUrl": "http://10.66.66.1:21083/control" }
+      ]
+    },
+    { "id": "group-5", "name": "Group 5", "mode": "wireguard-real", "subnet": "10.101.5.0/24",
+      "devices": [
+        { "id": "group5-camera", "name": "Camera Sim", "type": "camera", "statusUrl": "http://10.66.66.1:22081/status" },
+        { "id": "group5-sensor", "name": "Sensor Sim", "type": "sensor", "statusUrl": "http://10.66.66.1:22082/status" },
+        { "id": "group5-controller", "name": "Controller Sim", "type": "controller", "statusUrl": "http://10.66.66.1:22083/status", "controlUrl": "http://10.66.66.1:22083/control" }
+      ]
+    },
+    { "id": "group-6", "name": "Group 6", "mode": "wireguard-real", "subnet": "10.101.6.0/24",
+      "devices": [
+        { "id": "group6-camera", "name": "Camera Sim", "type": "camera", "statusUrl": "http://10.66.66.1:23081/status" },
+        { "id": "group6-sensor", "name": "Sensor Sim", "type": "sensor", "statusUrl": "http://10.66.66.1:23082/status" },
+        { "id": "group6-controller", "name": "Controller Sim", "type": "controller", "statusUrl": "http://10.66.66.1:23083/status", "controlUrl": "http://10.66.66.1:23083/control" }
+      ]
+    }
+  ],
+  "tests": { "transferCount": 10, "recoveryTimeoutSeconds": 30, "stabilitySeconds": 300 },
+  "nodeMappings": [
+    { "groupId": "group-1", "mode": "wireguard-real", "wireguardIp": "10.66.66.1", "deviceBasePorts": { "camera": 18081, "sensor": 18082, "controller": 18083 } },
+    { "groupId": "group-2", "mode": "wireguard-real", "wireguardIp": "10.66.66.1", "deviceBasePorts": { "camera": 19081, "sensor": 19082, "controller": 19083 } },
+    { "groupId": "group-3", "mode": "wireguard-real", "wireguardIp": "10.66.66.1", "deviceBasePorts": { "camera": 20081, "sensor": 20082, "controller": 20083 } },
+    { "groupId": "group-4", "mode": "wireguard-real", "wireguardIp": "10.66.66.1", "deviceBasePorts": { "camera": 21081, "sensor": 21082, "controller": 21083 } },
+    { "groupId": "group-5", "mode": "wireguard-real", "wireguardIp": "10.66.66.1", "deviceBasePorts": { "camera": 22081, "sensor": 22082, "controller": 22083 } },
+    { "groupId": "group-6", "mode": "wireguard-real", "wireguardIp": "10.66.66.1", "deviceBasePorts": { "camera": 23081, "sensor": 23082, "controller": 23083 } }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "reportTitle": "Phase 3 Network Acceptance Report",
+  "generatedAt": "2026-06-03T05:54:16.669Z",
+  "verdict": "PASS",
+  "failReasons": [],
+  "netCfgExists": true,
+  "netMode": "hybrid",
+  "netGroups": 3,
+  "netmakerEnabled": "No",
+  "wgGui": true,
+  "wgCli": {
+    "ok": true,
+    "version": "wireguard-tools v1.0.20260223 - https://git.zx2c4.com/wireguard-tools/",
+    "ifaces": 0
+  },
+  "nmStatus": "disabled",
+  "simPorts": 9,
+  "g1conn": "PASS (3/3 devices)",
+  "g2conn": "PASS (3/3 devices)",
+  "g3conn": "PASS (3/3 devices)",
+  "isolation": "PASS (logical)",
+  "transfer": "PASS (10/10)",
+  "cmd": "PASS",
+  "recovery": "PASS",
+  "lockOk": "PASS",
+  "features": [
+    "Topology",
+    "WireGuard Check",
+    "Netmaker Check",
+    "Device Sim 9-port",
+    "Connectivity 3 groups",
+    "Isolation",
+    "10x Transfer",
+    "Command",
+    "Recovery",
+    "Lock System",
+    "Sim Start/Stop",
+    "Report Generation"
+  ]
+}

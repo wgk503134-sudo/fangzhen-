@@ -1,0 +1,31 @@
+{
+  "recoveryThresholdSeconds": 30,
+  "configSnapshot": {
+    "files": [
+      "config/network-demo.json",
+      "config/network-isolation-rules.json"
+    ]
+  },
+  "sequencePolicy": {
+    "strictIncreasing": true,
+    "allowDuplicate": false,
+    "allowOutOfOrder": false
+  },
+  "groups": [
+    { "groupId": "group-1", "devices": { "camera": 18081, "sensor": 18082, "controller": 18083 } },
+    { "groupId": "group-2", "devices": { "camera": 19081, "sensor": 19082, "controller": 19083 } },
+    { "groupId": "group-3", "devices": { "camera": 20081, "sensor": 20082, "controller": 20083 } },
+    { "groupId": "group-4", "devices": { "camera": 21081, "sensor": 21082, "controller": 21083 } },
+    { "groupId": "group-5", "devices": { "camera": 22081, "sensor": 22082, "controller": 22083 } },
+    { "groupId": "group-6", "devices": { "camera": 23081, "sensor": 23082, "controller": 23083 } }
+  ],
+  "outputDirs": {
+    "history": "02-demo-data/outputs/network/consistency-history",
+    "reports": "02-demo-data/outputs/reports",
+    "snapshots": "02-demo-data/outputs/network/consistency-snapshots"
+  },
+  "deviceSimSeqSupport": {
+    "available": false,
+    "note": "ECS device-sim /latest and /sync endpoints pending deployment. Platform-side seq tracking used as fallback."
+  }
+}
