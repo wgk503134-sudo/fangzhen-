@@ -9,6 +9,8 @@
 
 # Build output
 01-platform-source/frontend/dist/
+03-cad-3d-modules/dist/
+03-cad-3d-modules/node_modules/
 
 # Logs & runtime state
 **/*.log

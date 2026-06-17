@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="8" fill="#6a1b9a"/>
+  <rect x="8" y="8" width="104" height="104" rx="6" fill="none" stroke="#ce93d8" stroke-width="2" opacity="0.5"/>
+  <circle cx="60" cy="48" r="22" fill="none" stroke="#ce93d8" stroke-width="3"/>
+  <rect x="28" y="78" width="64" height="18" rx="4" fill="#ce93d8" opacity="0.35"/>
+  <text x="60" y="52" fill="#fff" font-size="11" font-family="system-ui,sans-serif" text-anchor="middle">红外探测器</text>
+  <text x="60" y="108" fill="#ce93d8" font-size="9" font-family="system-ui,sans-serif" text-anchor="middle">安防设备</text>
+</svg>

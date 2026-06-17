@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="64" viewBox="0 0 96 64" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="红外探测器工程图例">
+<title>红外探测器工程图例</title>
+<style>.thin{stroke-width:1.4}.text{font-family:Arial,'Microsoft YaHei',sans-serif;font-size:9px;fill:#111;stroke:none;font-weight:700}.small{font-size:7px;font-weight:600}.port{fill:#fff;stroke:#111;stroke-width:1.5}</style>
+<path d="M28 42 A20 20 0 0 1 68 42"/><path class="thin" d="M34 42 A14 14 0 0 1 62 42"/><path class="thin" d="M40 42 A8 8 0 0 1 56 42"/><circle cx="48" cy="42" r="4"/><path class="thin" d="M48 22 V34 M38 26 L44 35 M58 26 L52 35"/><circle class="port" cx="18" cy="36" r="3"/><circle class="port" cx="78" cy="36" r="3"/>
+<text class="text" x="48" y="59" text-anchor="middle">PIR</text>
+</svg>

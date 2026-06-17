@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="64" viewBox="0 0 96 64" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="摄像机工程图例">
+<title>摄像机工程图例</title>
+<style>.thin{stroke-width:1.4}.text{font-family:Arial,'Microsoft YaHei',sans-serif;font-size:9px;fill:#111;stroke:none;font-weight:700}.small{font-size:7px;font-weight:600}.port{fill:#fff;stroke:#111;stroke-width:1.5}</style>
+<rect x="26" y="22" width="34" height="20" rx="2"/><path d="M60 27 L76 20 L76 44 L60 37 Z"/><path class="thin" d="M22 28 H14 M22 36 H14"/><circle class="port" cx="12" cy="32" r="3"/><circle class="port" cx="12" cy="42" r="3"/><path class="thin" d="M31 42 L25 50 H39 L35 42"/><path class="thin" d="M75 26 C82 30 82 34 75 38"/><text class="text small" x="43" y="35" text-anchor="middle">CCTV</text>
+<text class="text" x="48" y="59" text-anchor="middle">CAM</text>
+</svg>

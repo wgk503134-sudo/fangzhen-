@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GLB 场景预览</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #0a1018; color: #e8f4ff; }
+    #bar {
+      display: flex; align-items: center; gap: 12px;
+      padding: 10px 16px; background: #121c28; border-bottom: 1px solid #243447;
+    }
+    #bar input[type=file] { color: #8ba3c7; font-size: 13px; }
+    #info { font-size: 12px; color: #8ba3c7; margin-left: auto; }
+    #canvas { width: 100vw; height: calc(100vh - 44px); display: block; }
+    .hint { font-size: 12px; color: #4fc3f7; }
+  </style>
+</head>
+<body>
+  <div id="bar">
+    <strong>GLB 场景预览</strong>
+    <input id="file" type="file" accept=".glb,.gltf" />
+    <span class="hint">选择导出的 .glb 预览（支持 meshopt 压缩格式）；完整规则见 scene.json</span>
+    <span id="info">未加载</span>
+  </div>
+  <canvas id="canvas"></canvas>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/libs/three/build/three.module.js",
+      "three/addons/": "/libs/three/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { MeshoptDecoder } from '/libs/meshoptimizer/meshopt_decoder.mjs';
+
+    const canvas = document.getElementById('canvas');
+    const info = document.getElementById('info');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight - 44);
+    renderer.outputEncoding = THREE.sRGBEncoding;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0a1018);
+    const camera = new THREE.PerspectiveCamera(50, window.innerWidth / (window.innerHeight - 44), 0.1, 200);
+    camera.position.set(6, 5, 8);
+    const controls = new OrbitControls(camera, canvas);
+    controls.target.set(0, 0.8, 0);
+    controls.update();
+
+    scene.add(new THREE.AmbientLight(0xffffff, 0.55));
+    const dir = new THREE.DirectionalLight(0xffffff, 0.85);
+    dir.position.set(5, 10, 7);
+    scene.add(dir);
+    scene.add(new THREE.GridHelper(20, 20, 0x243447, 0x182230));
+
+    let current = null;
+    const loader = new GLTFLoader();
+    await MeshoptDecoder.ready;
+    loader.setMeshoptDecoder(MeshoptDecoder);
+
+    function fitCamera(root) {
+      const box = new THREE.Box3().setFromObject(root);
+      const size = box.getSize(new THREE.Vector3());
+      const center = box.getCenter(new THREE.Vector3());
+      const maxDim = Math.max(size.x, size.y, size.z, 1);
+      controls.target.copy(center);
+      camera.position.copy(center).add(new THREE.Vector3(maxDim * 1.2, maxDim, maxDim * 1.4));
+      controls.update();
+    }
+
+    async function loadFile(file) {
+      const start = performance.now();
+      if (current) {
+        scene.remove(current);
+        current.traverse((c) => {
+          if (c.isMesh) {
+            c.geometry?.dispose();
+            const m = c.material;
+            if (Array.isArray(m)) m.forEach((x) => x.dispose());
+            else m?.dispose();
+          }
+        });
+        current = null;
+      }
+      const url = URL.createObjectURL(file);
+      try {
+        const gltf = await loader.loadAsync(url);
+        current = gltf.scene;
+        scene.add(current);
+        fitCamera(current);
+        let meshCount = 0;
+        let wireCount = 0;
+        current.traverse((c) => {
+          if (c.isMesh) meshCount++;
+          if (c.name && c.name.startsWith('Wire_')) wireCount++;
+        });
+        const ms = Math.round(performance.now() - start);
+        const wireNote = wireCount > 0 ? ` · ${wireCount} 条连线` : '';
+        info.textContent = `${file.name} · ${(file.size / 1024).toFixed(1)} KB · ${meshCount} 网格${wireNote} · 加载 ${ms}ms`;
+      } catch (e) {
+        info.textContent = '加载失败：' + (e.message || e);
+      } finally {
+        URL.revokeObjectURL(url);
+      }
+    }
+
+    document.getElementById('file').addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (file) loadFile(file);
+    });
+
+    function animate() {
+      requestAnimationFrame(animate);
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+      const h = window.innerHeight - 44;
+      renderer.setSize(window.innerWidth, h);
+      camera.aspect = window.innerWidth / h;
+      camera.updateProjectionMatrix();
+    });
+  </script>
+</body>
+</html>

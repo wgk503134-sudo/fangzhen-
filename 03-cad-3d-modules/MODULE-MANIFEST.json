@@ -1,0 +1,97 @@
+{
+  "exportedAt": "2026-06-17T08:23:25.630Z",
+  "source": "things3deditor/platform",
+  "modules": {
+    "cad": {
+      "view": "src/views/CadEditor.vue",
+      "route": "/cad-editor",
+      "components": "src/components/cad/",
+      "store": "src/stores/cad.ts",
+      "utils": [
+        "src/utils/cadExport.ts",
+        "src/utils/cadSvgBuilder.ts",
+        "src/utils/cadCableTrayRouting.ts",
+        "src/utils/cadConnectionDecor.ts",
+        "src/utils/cadLegendSymbols.ts",
+        "src/utils/cadLocalSymbolSvgContent.ts",
+        "src/utils/cadDimension.ts",
+        "src/utils/cadHitTest.ts",
+        "src/utils/cadDrawingImport.ts"
+      ],
+      "data": [
+        "src/data/cadDevices.ts",
+        "src/data/cadDevicePorts.ts",
+        "src/data/cadConnectionRules.ts",
+        "src/data/cadLocalSymbolLibrary.ts"
+      ],
+      "publicAssets": [
+        "public/images/devices/",
+        "public/images/devices/cad_local_symbol_library/"
+      ]
+    },
+    "threeD": {
+      "view": "src/views/ThreeDEditor.vue",
+      "trainingView": "src/views/TrainingViewer.vue",
+      "routes": [
+        "/three-editor",
+        "/training/:uploadId"
+      ],
+      "components": "src/components/three/",
+      "store": "src/stores/threeDemo.ts",
+      "utils": [
+        "src/utils/threeModelLoader.ts",
+        "src/utils/threeProceduralModels.ts",
+        "src/utils/threeSceneExporter.ts",
+        "src/utils/threeModelSurface.ts",
+        "src/utils/threeCableTrayRouting.ts",
+        "src/utils/glbCompress.ts",
+        "src/utils/gltfLoaderSetup.ts",
+        "src/utils/customModelStorage.ts",
+        "src/utils/sceneJsonImport.ts",
+        "src/utils/sceneUploadStorage.ts",
+        "src/utils/threeExport.ts",
+        "src/utils/threePortRules.ts"
+      ],
+      "data": [
+        "src/data/threeModelManifest.ts",
+        "src/data/threeModels.ts",
+        "src/data/toolModels.ts"
+      ],
+      "publicAssets": [
+        "public/models/",
+        "public/glb-viewer.html",
+        "public/libs/"
+      ]
+    },
+    "shared": {
+      "stores": [
+        "src/stores/connectionRules.ts",
+        "src/stores/sceneToolRegistry.ts",
+        "src/stores/demo.ts"
+      ],
+      "data": [
+        "src/data/sharedConnectionRules.ts",
+        "src/data/scoreItems.ts",
+        "src/data/platformMeta.ts",
+        "src/data/demoPresentation.ts"
+      ],
+      "utils": [
+        "src/utils/sharedConnectionValidation.ts",
+        "src/utils/sceneToolSync.ts",
+        "src/utils/sceneObjectDeviceType.ts",
+        "src/utils/reportExport.ts"
+      ],
+      "adapters": [
+        "src/adapters/threeEditorAdapter.ts"
+      ],
+      "styles": [
+        "src/styles/global.scss"
+      ]
+    }
+  },
+  "npmScripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-device-photos.mjs && node scripts/copy-glb-viewer-libs.mjs && vue-tsc --noEmit && vite build",
+    "export:models": "node scripts/export-security-models.mjs"
+  }
+}

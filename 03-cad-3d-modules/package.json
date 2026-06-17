@@ -1,0 +1,36 @@
+{
+  "name": "security-sim-demo-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-device-photos.mjs && node scripts/copy-glb-viewer-libs.mjs && vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "export:models": "node scripts/export-security-models.mjs",
+    "export:device-photos": "node scripts/generate-device-photos.mjs",
+    "copy:viewer-libs": "node scripts/copy-glb-viewer-libs.mjs"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@gltf-transform/core": "^4.4.0",
+    "@gltf-transform/extensions": "^4.4.0",
+    "@gltf-transform/functions": "^4.4.0",
+    "draco3dgltf": "^1.5.7",
+    "echarts": "^5.5.1",
+    "element-plus": "^2.8.8",
+    "meshoptimizer": "^1.1.1",
+    "pinia": "^2.2.6",
+    "three": "^0.131.3",
+    "vue": "^3.5.13",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@types/three": "^0.131.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "sass": "^1.81.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vue-tsc": "^2.1.6"
+  }
+}

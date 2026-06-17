@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #060d18;
+  color: #c8d9f0;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root {
+  --bg-base: #060d18;
+  --bg-panel: #0c1829;
+  --border-color: #1a3050;
+  --text-muted: #6b8299;
+  --accent: #4fc3f7;
+  --accent-dim: #1565c0;
+  --success: #66bb6a;
+  --panel-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Element Plus 深色大屏适配 */
+.el-table {
+  --el-table-bg-color: transparent;
+  --el-table-tr-bg-color: transparent;
+  --el-table-header-bg-color: rgba(26, 48, 80, 0.6);
+  --el-table-row-hover-bg-color: rgba(79, 195, 247, 0.06);
+  --el-table-border-color: var(--border-color);
+  --el-table-text-color: #c8d9f0;
+  --el-table-header-text-color: #8ba3c7;
+}
+
+.el-progress__text {
+  color: var(--text-muted) !important;
+  font-size: 12px !important;
+}
+
+.el-result__title p {
+  color: #e8f4ff !important;
+}
+
+.el-result__subtitle p {
+  color: var(--text-muted) !important;
+}

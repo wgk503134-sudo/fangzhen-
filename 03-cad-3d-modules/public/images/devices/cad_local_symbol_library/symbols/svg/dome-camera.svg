@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="64" viewBox="0 0 96 64" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="半球摄像机工程图例">
+<title>半球摄像机工程图例</title>
+<style>.thin{stroke-width:1.4}.text{font-family:Arial,'Microsoft YaHei',sans-serif;font-size:9px;fill:#111;stroke:none;font-weight:700}.small{font-size:7px;font-weight:600}.port{fill:#fff;stroke:#111;stroke-width:1.5}</style>
+<path d="M24 36 A24 24 0 0 1 72 36"/><path d="M22 36 H74"/><path class="thin" d="M32 36 C34 47 62 47 64 36"/><circle cx="48" cy="38" r="8"/><circle class="thin" cx="48" cy="38" r="3"/><circle class="port" cx="20" cy="36" r="3"/><circle class="port" cx="76" cy="36" r="3"/>
+<text class="text" x="48" y="59" text-anchor="middle">DOME</text>
+</svg>
