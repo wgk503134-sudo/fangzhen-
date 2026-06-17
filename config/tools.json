@@ -1,0 +1,10 @@
+{
+  "platformSourceDir": "",
+  "demoDataDir": "",
+  "reportsDir": "",
+  "outputsDir": "",
+  "outputsNetworkDir": "",
+  "wireguardExe": "C:\\Program Files\\WireGuard\\wireguard.exe",
+  "wgExe": "C:\\Program Files\\WireGuard\\wg.exe",
+  "netclientExe": ""
+}

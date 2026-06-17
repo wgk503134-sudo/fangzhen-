@@ -1,0 +1,14 @@
+{
+  "mode": "wireguard-only-single-ecs",
+  "defaultPolicy": "deny-cross-group",
+  "description": "平台 ACL 逻辑隔离规则 — 单 ECS + Windows WireGuard 原生链路。6组设备为端口组模拟，跨组访问由后端 ACL 拦截。",
+  "groups": [
+    { "groupId": "group-1", "allowedUsers": ["userA"], "devices": { "camera": 18081, "sensor": 18082, "controller": 18083 } },
+    { "groupId": "group-2", "allowedUsers": ["userB"], "devices": { "camera": 19081, "sensor": 19082, "controller": 19083 } },
+    { "groupId": "group-3", "allowedUsers": ["userC"], "devices": { "camera": 20081, "sensor": 20082, "controller": 20083 } },
+    { "groupId": "group-4", "allowedUsers": ["userD"], "devices": { "camera": 21081, "sensor": 21082, "controller": 21083 } },
+    { "groupId": "group-5", "allowedUsers": ["userE"], "devices": { "camera": 22081, "sensor": 22082, "controller": 22083 } },
+    { "groupId": "group-6", "allowedUsers": ["userF"], "devices": { "camera": 23081, "sensor": 23082, "controller": 23083 } }
+  ],
+  "note": "本演示采用平台 ACL 访问控制规则模拟 6 组逻辑隔离。跨组访问由后端 ACL 拦截。"
+}

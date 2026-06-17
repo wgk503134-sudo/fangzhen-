@@ -1,0 +1,9 @@
+**/node_modules/
+demo-data/outputs/logs/
+demo-data/outputs/network/device-sim-pids.json
+demo-data/outputs/network/exclusive-lock.json
+demo-data/outputs/network/consistency-snapshots/
+backend/server.log
+frontend/vite.log
+.DS_Store
+Thumbs.db
